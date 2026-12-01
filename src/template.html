@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roy</title>
+  <meta name="description" content="Developer, tinkerer, and lifelong fan of a good story.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero wrap">
+    <div class="intro">
+      <h1>Hi, I'm Roy.</h1>
+      <p class="tagline">Developer, tinkerer, and lifelong fan of a good story.</p>
+      <p>My road into software took a detour: at 26 I went back to school to study
+        Electronics-ICT. An internship turned into my first developer job, and I've been
+        hooked on learning ever since. This page is where my side projects live.</p>
+      <nav class="links">
+        <a class="btn" href="#projects">See what I'm building</a>
+        <a href="https://github.com/RoyC1989">GitHub</a>
+      </nav>
+    </div>
+
+    <!-- One "system" per interest; a random one is shown, click to cycle. -->
+    <figure class="scenes" title="Click for another">
+      <!-- Space: our small backyard around Sol -->
+      <svg class="scene active" data-title="Space" viewBox="-160 -160 320 320" aria-hidden="true">
+        <defs><radialGradient id="g-space"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#f4b860"/><stop offset="1" stop-color="#f4b86000"/></radialGradient></defs>
+        <circle r="40" fill="url(#g-space)"/>
+        <circle r="16" fill="#ffd27a"/>
+        <g class="orbits"><circle r="38"/><circle r="58"/><circle r="82"/><circle r="110"/><circle r="145"/></g>
+        <g class="orb o1"><circle cx="38" r="3" fill="#b9a99a"/></g>
+        <g class="orb o2"><circle cx="58" r="5" fill="#e8c38a"/></g>
+        <g class="orb o3"><circle cx="82" r="5.5" fill="#6fa8dc"/><circle cx="91" r="1.5" fill="#ccc"/></g>
+        <g class="orb o4"><circle cx="110" r="4" fill="#d0704b"/></g>
+        <g class="orb o5"><circle cx="145" r="10" fill="#d9b48f"/><ellipse cx="145" rx="17" ry="4" fill="none" stroke="#e8d3b5" stroke-width="1.5"/></g>
+      </svg>
+
+      <!-- Board games with lore: an island, with dice, a meeple and a card in orbit -->
+      <svg class="scene" data-title="Board games with lore" viewBox="-160 -160 320 320" aria-hidden="true">
+        <defs>
+          <radialGradient id="g-board"><stop offset="0" stop-color="#5fa8d3"/><stop offset="1" stop-color="#5fa8d300"/></radialGradient>
+          <polygon id="hex" points="0,-17 14.7,-8.5 14.7,8.5 0,17 -14.7,8.5 -14.7,-8.5"/>
+        </defs>
+        <circle r="58" fill="url(#g-board)" opacity=".5"/>
+        <use href="#hex" fill="#6aa36f" transform="translate(-15 -13)"/>
+        <use href="#hex" fill="#d9b48f" transform="translate(15 -13)"/>
+        <use href="#hex" fill="#8a9a5b" transform="translate(0 13)"/>
+        <g class="orbits"><circle r="70"/><circle r="102"/><circle r="138"/></g>
+        <g class="orb o2"><rect x="62" y="-8" width="16" height="16" rx="3" fill="#e8e0d0"/><circle cx="66" cy="-4" r="1.6" fill="#333"/><circle cx="70" r="1.6" fill="#333"/><circle cx="74" cy="4" r="1.6" fill="#333"/></g>
+        <!-- chess king -->
+        <g class="orb o4" fill="#e8e0d0">
+          <rect x="101" y="-17" width="2" height="7"/><rect x="98.5" y="-14.5" width="7" height="2"/>
+          <path d="M95-9H109L106-3H98Z"/><path d="M98-2H106L108 8H96Z"/>
+          <rect x="93" y="8" width="18" height="3.5" rx="1.2"/>
+        </g>
+        <!-- a small hand of cards -->
+        <g class="orb o5" stroke="#0b0e17" stroke-width=".8">
+          <rect x="132" y="-12" width="12" height="18" rx="2" fill="#6fa8dc" transform="rotate(-18 138 10)"/>
+          <rect x="132" y="-12" width="12" height="18" rx="2" fill="#e05a6a"/>
+          <rect x="132" y="-12" width="12" height="18" rx="2" fill="#e8e0d0" transform="rotate(18 138 10)"/>
+          <circle cx="141.5" cy="-5" r="2" fill="#e05a6a" stroke="none" transform="rotate(18 138 10)"/>
+        </g>
+      </svg>
+
+      <!-- Tabletop RPGs: a d20 with smaller dice in orbit -->
+      <svg class="scene" data-title="Tabletop RPGs" viewBox="-160 -160 320 320" aria-hidden="true">
+        <defs><radialGradient id="g-rpg"><stop offset="0" stop-color="#f4b860"/><stop offset="1" stop-color="#f4b86000"/></radialGradient></defs>
+        <circle r="60" fill="url(#g-rpg)" opacity=".35"/>
+        <g fill="none" stroke="#f4b860" stroke-width="2" stroke-linejoin="round">
+          <polygon points="0,-34 29.4,-17 29.4,17 0,34 -29.4,17 -29.4,-17" fill="#f4b86022"/>
+          <polygon points="0,-18 15.6,9 -15.6,9"/>
+          <path d="M0-18-29.4-17M0-18 0-34M0-18 29.4-17M15.6 9 29.4-17M15.6 9 29.4 17M15.6 9 0 34M-15.6 9-29.4 17M-15.6 9-29.4-17M-15.6 9 0 34"/>
+        </g>
+        <text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffd27a">20</text>
+        <g class="orbits"><circle r="62"/><circle r="92"/><circle r="120"/><circle r="148"/></g>
+        <g class="orb o1"><polygon points="62,-8 69,5 55,5" fill="#6fa8dc"/></g>
+        <g class="orb o3"><rect x="85" y="-7" width="14" height="14" rx="2.5" fill="#e8e0d0"/><circle cx="92" r="1.8" fill="#333"/></g>
+        <g class="orb o4"><polygon points="120,-10 128,0 120,10 112,0" fill="#b48ee0"/><path d="M112 0H128" stroke="#7d5bb0"/></g>
+        <g class="orb o5"><polygon points="148,-9 156.6,-2.8 153.3,7.3 142.7,7.3 139.4,-2.8" fill="#6aa36f"/></g>
+      </svg>
+
+      <!-- Story-driven games: a gamepad with a heart, a star and a coin in orbit -->
+      <svg class="scene" data-title="Story-driven games" viewBox="-160 -160 320 320" aria-hidden="true">
+        <defs>
+          <radialGradient id="g-game"><stop offset="0" stop-color="#b48ee0"/><stop offset="1" stop-color="#b48ee000"/></radialGradient>
+          <polygon id="star" points="0,-7 1.76,-2.43 6.66,-2.16 2.85,0.93 4.11,5.66 0,3 -4.11,5.66 -2.85,0.93 -6.66,-2.16 -1.76,-2.43"/>
+        </defs>
+        <circle r="62" fill="url(#g-game)" opacity=".4"/>
+        <!-- computer with a little game world on screen -->
+        <rect x="-36" y="-30" width="72" height="48" rx="4" fill="#2a3045" stroke="#f4b860" stroke-width="2"/>
+        <rect x="-31" y="-25" width="62" height="38" rx="1.5" fill="#1b2236"/>
+        <circle cx="18" cy="-15" r="4" fill="#e8d3b5"/>
+        <polygon points="-31,13 -16,-6 -6,5 4,-10 18,7 31,-2 31,13" fill="#7d5bb0"/>
+        <polygon points="-31,13 -20,4 -8,13" fill="#5a4290"/>
+        <rect x="-4" y="18" width="8" height="8" fill="#2a3045"/>
+        <rect x="-16" y="26" width="32" height="3.5" rx="1.7" fill="#3a4260"/>
+        <g class="orbits"><circle r="62"/><circle r="95"/><circle r="125"/><circle r="150"/></g>
+        <g class="orb o2"><path d="M62 6C52-2 54-10 59-10 61-10 62-8 62-7 62-8 63-10 65-10 70-10 72-2 62 6Z" fill="#e05a6a"/></g>
+        <!-- controller -->
+        <g class="orb o3">
+          <rect x="82" y="-8" width="26" height="15" rx="7.5" fill="#2a3045" stroke="#f4b860" stroke-width="1.5"/>
+          <path d="M86.5-.5h6M89.5-3.5v6" stroke="#f4b860" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="100" cy="-2" r="1.6" fill="#e05a6a"/><circle cx="103.5" cy="1.5" r="1.6" fill="#6fa8dc"/>
+        </g>
+        <!-- wand -->
+        <g class="orb o4">
+          <path d="M117 10 130-5" stroke="#b07a2a" stroke-width="2.5" stroke-linecap="round"/>
+          <use href="#star" transform="translate(132 -8) scale(.85)" fill="#ffd27a"/>
+          <circle cx="139" cy="-2" r="1" fill="#ffd27a"/><circle cx="127" cy="-14" r="1" fill="#ffd27a"/><circle cx="137" cy="-15" r=".8" fill="#fff3c4"/>
+        </g>
+        <g class="orb o5"><path d="M143 7 155-5M153-7l4 4M145 1l4 4" stroke="#cfd6e4" stroke-width="2" stroke-linecap="round"/></g>
+      </svg>
+
+      <!-- A good story: an open book with a star, the moon, a quill and a speech bubble -->
+      <svg class="scene" data-title="A good story, anywhere" viewBox="-160 -160 320 320" aria-hidden="true">
+        <defs>
+          <radialGradient id="g-book"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#fff3c400"/></radialGradient>
+          <polygon id="star2" points="0,-7 1.76,-2.43 6.66,-2.16 2.85,0.93 4.11,5.66 0,3 -4.11,5.66 -2.85,0.93 -6.66,-2.16 -1.76,-2.43"/>
+        </defs>
+        <circle r="62" fill="url(#g-book)" opacity=".35"/>
+        <g fill="#e8e0d0" stroke="#f4b860" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M0-14C-12-22-30-22-40-18V22C-30 18-12 18 0 26Z"/>
+          <path d="M0-14C12-22 30-22 40-18V22C30 18 12 18 0 26Z"/>
+        </g>
+        <path d="M-32-8H-8M-32 0H-8M-32 8H-14M8-8H32M8 0H32M8 8H26" stroke="#9aa3b5" stroke-width="1.5"/>
+        <g class="orbits"><circle r="62"/><circle r="86"/><circle r="110"/><circle r="132"/><circle r="150"/></g>
+        <g class="orb o1"><use href="#star2" x="62" fill="#ffd27a"/></g>
+        <!-- a nice cup of coffee or tea -->
+        <g class="orb o2">
+          <path d="M83-11q-2-3 0-6M87-11q-2-3 0-6" fill="none" stroke="#cfd6e4" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+          <path d="M92-3a3.5 3.5 0 0 1 0 7" fill="none" stroke="#e8e0d0" stroke-width="2"/>
+          <rect x="79" y="-6" width="13" height="13" rx="2.5" fill="#e8e0d0"/>
+          <rect x="80" y="-5" width="11" height="2.5" rx="1" fill="#8b5a2b"/>
+        </g>
+        <g class="orb o3"><path d="M113-8A8 8 0 1 0 113 8 10 10 0 0 1 113-8Z" fill="#e8d3b5"/></g>
+        <g class="orb o4"><path d="M125 8Q129-6 141-12 137 0 125 8Z" fill="#cfd6e4"/><path d="M125 8 121 12" stroke="#cfd6e4" stroke-width="1.5"/></g>
+        <g class="orb o5"><rect x="139" y="-9" width="24" height="15" rx="4" fill="#6fa8dc"/><path d="M144 6 142 11 149 6Z" fill="#6fa8dc"/><path d="M144-3H158M144 1H153" stroke="#dbe9f6" stroke-width="1.3"/></g>
+      </svg>
+
+      <!-- Tinkering: a little board with a gear, an LED, wifi and a spark in orbit -->
+      <svg class="scene" data-title="Tinkering" viewBox="-160 -160 320 320" aria-hidden="true">
+        <defs><radialGradient id="g-tink"><stop offset="0" stop-color="#6aa36f"/><stop offset="1" stop-color="#6aa36f00"/></radialGradient></defs>
+        <circle r="62" fill="url(#g-tink)" opacity=".4"/>
+        <rect x="-36" y="-24" width="72" height="48" rx="4" fill="#2f7a4f" stroke="#9fd3a8" stroke-width="1"/>
+        <rect x="-10" y="-8" width="20" height="20" rx="2" fill="#1b1f2a"/>
+        <g fill="#f4b860"><circle cx="-28" cy="-18" r="1.6"/><circle cx="-22" cy="-18" r="1.6"/><circle cx="-16" cy="-18" r="1.6"/><circle cx="-10" cy="-18" r="1.6"/><circle cx="-4" cy="-18" r="1.6"/><circle cx="2" cy="-18" r="1.6"/><circle cx="8" cy="-18" r="1.6"/><circle cx="14" cy="-18" r="1.6"/></g>
+        <rect x="20" y="0" width="12" height="16" rx="1" fill="#b9c0cc"/>
+        <g class="orbits"><circle r="65"/><circle r="95"/><circle r="125"/><circle r="150"/></g>
+        <g class="orb o2"><circle cx="65" r="6" fill="none" stroke="#b9a99a" stroke-width="5" stroke-dasharray="3 2.2"/><circle cx="65" r="3" fill="#b9a99a"/></g>
+        <g class="orb o3"><circle cx="95" r="9" fill="#e05a6a" opacity=".3"/><circle cx="95" r="4" fill="#e05a6a"/></g>
+        <g class="orb o4"><path d="M117-2A11 11 0 0 1 133-2M120 2A6 6 0 0 1 130 2" fill="none" stroke="#6fa8dc" stroke-width="2" stroke-linecap="round"/><circle cx="125" cy="6" r="1.8" fill="#6fa8dc"/></g>
+        <g class="orb o5"><polygon points="152,-10 144,2 150,2 147,11 156,-2 150,-2" fill="#ffd27a"/></g>
+      </svg>
+
+      <figcaption>Orbiting today: <b>Space</b></figcaption>
+    </figure>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>What I'm into</h2>
+      <div class="interests">
+        <article data-scene="0">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="11" ry="3.5" transform="rotate(-20 12 12)"/></svg>
+          <h3>Space</h3>
+          <p>The sheer size of the universe, and the little neighbourhood we have around the Sun.
+            RoverBook started because NASA's photo API was there and I wanted to build something space-related.</p>
+        </article>
+        <article data-scene="1">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.3" class="dot"/><circle cx="16" cy="16" r="1.3" class="dot"/><circle cx="12" cy="12" r="1.3" class="dot"/></svg>
+          <h3>Board games with lore</h3>
+          <p>Games where the theme tells a story, like Spirit Island or Betrayal at the House on the Hill.</p>
+        </article>
+        <article data-scene="2">
+          <svg viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M12 6 17 15H7z"/></svg>
+          <h3>Tabletop RPGs</h3>
+          <p>D&amp;D and Daggerheart, around a table with friends.</p>
+        </article>
+        <article data-scene="3">
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11" r="1" class="dot"/><circle cx="18" cy="14" r="1" class="dot"/></svg>
+          <h3>Story-driven games</h3>
+          <p>If it has a good narrative, I'm in.</p>
+        </article>
+        <article data-scene="4">
+          <svg viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"/></svg>
+          <h3>A good story, anywhere</h3>
+          <p>Books, shows, a campaign that goes off the rails.</p>
+        </article>
+        <article data-scene="5">
+          <svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+          <h3>Tinkering</h3>
+          <p>Raspberry Pis and home automation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>What I'm working on</h2>
+      <div class="projects">
+<!-- PROJECTS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">Updated <!-- UPDATED --> · Built from my public GitHub repos</footer>
+
+  <script>
+    // Interest "systems": cycle every few seconds, hover an interest to show its own,
+    // click the illustration to skip ahead. #scene-N picks a start scene.
+    const scenes = [...document.querySelectorAll('.scene')];
+    const caption = document.querySelector('.scenes b');
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const fromHash = Number(location.hash.match(/^#scene-(\d+)$/)?.[1]);
+    let current = Number.isInteger(fromHash) && scenes[fromHash] ? fromHash
+      : Math.floor(Math.random() * scenes.length);
+    let timer;
+
+    function show(i) {
+      current = i;
+      scenes.forEach((s, j) => s.classList.toggle('active', j === i));
+      caption.textContent = scenes[i].dataset.title;
+    }
+    function play() {
+      clearInterval(timer);
+      if (!calm) timer = setInterval(() => show((current + 1) % scenes.length), 10000);
+    }
+    const pause = () => clearInterval(timer);
+
+    show(current);
+    play();
+    document.querySelector('.scenes').addEventListener('click', () => { show((current + 1) % scenes.length); play(); });
+    document.querySelectorAll('[data-scene]').forEach((card) => {
+      card.addEventListener('mouseenter', () => { pause(); show(Number(card.dataset.scene)); });
+      card.addEventListener('mouseleave', play);
+    });
+  </script>
+</body>
+</html>

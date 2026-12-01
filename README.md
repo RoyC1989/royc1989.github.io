@@ -1,0 +1,37 @@
+# royc1989.github.io
+
+My personal homepage: who I am, what I'm into, and the projects I have going on.
+Live at <https://royc1989.github.io/>.
+
+## How it works
+
+- `src/template.html` holds all the text and the interest illustrations. Edit it like a normal web page.
+- `src/style.css` is the styling.
+- `scripts/build.mjs` fetches my public GitHub repos and writes `dist/` (the page plus its stylesheet).
+  The pure helpers live in `scripts/site.mjs`; tests are in `test/`.
+- A GitHub Action tests, builds and deploys on every push to `main` and once a day,
+  so new repos and activity show up without touching this repo.
+
+No dependencies; just Node (see `.nvmrc`).
+
+```sh
+npm test
+npm run build      # optional: GITHUB_TOKEN=... for a higher API rate limit
+```
+
+## Which projects show up
+
+Every public repo I own, newest activity first, except:
+
+- forks and archived repos,
+- repos with the topic `hide`,
+- this repo itself.
+
+The card text is the repo's GitHub description, so give each public repo one.
+
+## Interest illustrations
+
+Each interest has a small animated "system" in `src/template.html` (`<svg class="scene">`).
+The page cycles through them, hovering an interest card shows its own, and clicking skips ahead.
+`#scene-0` … `#scene-5` in the URL picks the starting one. The order of the scenes must match the
+order of the interest cards (`data-scene`).
