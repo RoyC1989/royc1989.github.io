@@ -34,4 +34,8 @@ The card text is the repo's GitHub description, so give each public repo one.
 Each interest has a small animated "system" in `src/template.html` (`<svg class="scene">`).
 The page cycles through them, hovering an interest card shows its own, and clicking skips ahead.
 `#scene-0` … `#scene-5` in the URL picks the starting one. The order of the scenes must match the
-order of the interest cards (`data-scene`).
+order of the interest cards (`data-scene`); `npm test` checks this.
+
+The avatar next to the greeting (my old silhouette) sits in a room with a prop per interest (`data-me`).
+Once the greeting scrolls away, a frosted bar at the top keeps the avatar in view, with the
+scene's `data-role` ("part-time wizard", "space explorer", …) under my name.

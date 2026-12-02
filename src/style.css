@@ -43,6 +43,20 @@ a { color: var(--accent); }
   padding-top: 4rem;
   padding-bottom: 2rem;
 }
+/* Frosted bar that slides in once the greeting is out of view, so the avatar stays in sight. */
+.bar { position: fixed; inset: 0 0 auto; z-index: 10; display: flex; align-items: center; gap: .75rem;
+  padding: .45rem max(1.5rem, calc((100% - 65rem) / 2)); color: var(--text); text-decoration: none;
+  background: #0b0e17a6; backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  border-bottom: 1px solid var(--line); transform: translateY(-110%); transition: transform .45s cubic-bezier(.2, .8, .2, 1); }
+.bar.shown { transform: none; }
+.bar-me { display: flex; }
+.bar .me { width: 2.75rem; height: 2.75rem; box-shadow: 0 0 0 1.5px #f4b86040; }
+.bar-text { display: grid; line-height: 1.25; }
+.role { color: var(--accent); font-size: .85rem; }
+.role.rise { animation: rise .6s ease; }
+@keyframes rise { from { opacity: 0; transform: translateY(.5em); } }
+@media (prefers-reduced-motion: reduce) { .bar { transition: none; } .role.rise { animation: none; } }
+
 /* My old silhouette next to the greeting; the room around it swaps with the hero scene. */
 .hello { display: flex; align-items: center; gap: 1.1rem; }
 .me { width: 6.5rem; height: 6.5rem; flex: none; border-radius: 50%; box-shadow: 0 0 0 2px #f4b86040, 0 0 24px -6px #f4b86066; }

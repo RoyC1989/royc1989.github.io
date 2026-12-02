@@ -13,4 +13,6 @@ Roy's personal homepage (GitHub Pages user site). See README.md for how it is bu
 - KISS: plain HTML/CSS, one small build script, no dependencies or frameworks.
 - Tests use node:test, Given/When/Then, one concept per test. Run `npm test` before committing.
 - Node version: current LTS, pinned in `.nvmrc` (shared with CI).
-- Keep `src/template.html` scene order in sync with the interest cards' `data-scene` indices.
+- Keep `src/template.html` scene order in sync with the interest cards' `data-scene` and the avatar's
+  `data-me` indices (test/template.test.mjs guards this). Each scene needs a `data-title` and `data-role`.
+- No realistic or drawn likeness of Roy's face online; the avatar is the silhouette from the first site.

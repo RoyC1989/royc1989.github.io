@@ -9,10 +9,15 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Sticky bar, shown once the greeting scrolls away; the script copies the avatar into it. -->
+  <a class="bar" href="#" aria-label="Back to top" inert>
+    <span class="bar-me"></span>
+    <span class="bar-text" aria-hidden="true"><b>Hi, I'm Roy.</b><span class="role"></span></span>
+  </a>
   <header class="hero wrap">
     <div class="intro">
       <div class="hello">
-        <!-- A drawn me; the scene around me follows the centre of gravity (data-me = scene index). -->
+        <!-- Me in a room that follows the centre of gravity (data-me = scene index). -->
         <svg class="me" viewBox="20 20 160 160" role="img" aria-label="Roy's silhouette">
           <defs>
             <clipPath id="me-clip"><circle cx="100" cy="100" r="80"/></clipPath>
@@ -33,7 +38,7 @@
                 <ellipse cx="166" cy="58" rx="26" ry="6" fill="none" stroke="#e8d3b5" stroke-width="2.5" transform="rotate(-18 166 58)"/></g>
               <circle cx="44" cy="80" r="6" fill="#6fa8dc"/><path d="M40 77q3-2 6 0q1 3-2 4z" fill="#5f9b5a"/><circle cx="46" cy="82" r="6" fill="#0e1530" opacity=".4" filter="url(#me-soft)"/><circle cx="53" cy="75" r="1.8" fill="#ccc"/>
             </g>
-            <g class="room" data-me="1"><!-- Board games: a game shelf and a hex map on the wall -->
+            <g class="room" data-me="2"><!-- Board games: a game shelf and a hex map on the wall -->
               <rect width="200" height="200" fill="#251f33"/>
               <circle cx="70" cy="40" r="50" fill="#f4b860" opacity=".12" filter="url(#me-blur)"/>
               <g transform="translate(-8 10)"><rect x="143" y="31" width="52" height="66" rx="3" fill="#000" opacity=".4" filter="url(#me-blur)"/><rect x="140" y="28" width="52" height="66" rx="3" fill="#1a3a3a" stroke="url(#me-gold)" stroke-width="3"/>
@@ -42,7 +47,7 @@
               <rect x="14" y="84" width="40" height="10" fill="#c8443a"/><rect x="18" y="94" width="34" height="9" fill="#5a8fc7"/><rect x="12" y="103" width="44" height="9" fill="#f4b860"/>
               <path d="M14 84h40v2H14zM18 94h34v2H18zM12 103h44v2H12z" fill="#fff" opacity=".18"/>
             </g>
-            <g class="room" data-me="2"><!-- Tabletop RPGs: a treasure map and candlelight -->
+            <g class="room" data-me="3"><!-- Tabletop RPGs: a treasure map and candlelight -->
               <rect width="200" height="200" fill="#2a211c"/>
               <circle cx="38" cy="76" r="44" fill="url(#me-glow)" class="pulse"/>
               <rect x="28" y="80" width="12" height="30" rx="2" fill="#efe3c8"/><path d="M28 80h12v4q-6 2-12 0z" fill="#fff8e6"/><path d="M34 72v8" stroke="#3a2a1c" stroke-width="1"/>
@@ -52,7 +57,7 @@
                 <path d="M148 80q10-20 20-14t12-24" fill="none" stroke="#8a4a34" stroke-width="2" stroke-dasharray="3 3"/>
                 <path d="M176 38l6 6m0-6l-6 6" stroke="#c8443a" stroke-width="2.5"/></g>
             </g>
-            <g class="room" data-me="3"><!-- Story-driven games: a dragon painting -->
+            <g class="room" data-me="4"><!-- Story-driven games: a dragon painting -->
               <rect width="200" height="200" fill="#221a2c"/>
               <circle cx="160" cy="60" r="40" fill="#c8443a" opacity=".15" filter="url(#me-blur)"/>
               <g transform="translate(-10 10)"><rect x="141" y="27" width="56" height="72" fill="#000" opacity=".45" filter="url(#me-blur)"/><rect x="138" y="24" width="56" height="72" rx="2" fill="#3a2430" stroke="url(#me-gold)" stroke-width="3"/>
@@ -60,7 +65,7 @@
                 <g fill="#c8443a"><path d="M160 66l8-28 6 18 10-16-4 26z" fill="#a8323a"/><ellipse cx="168" cy="70" rx="14" ry="6"/><path d="M178 68q8-6 8-14l7-1-4 6q3 6-6 13z"/><path d="M155 70q-9 6-5 14q2-6 8-10z"/></g>
                 <path d="M150 90h40" stroke="#5a3a40" stroke-width="5"/></g>
             </g>
-            <g class="room" data-me="4"><!-- A good story: bookshelves and a reading lamp glow -->
+            <g class="room" data-me="5"><!-- A good story: bookshelves and a reading lamp glow -->
               <rect width="200" height="200" fill="#1c2626"/>
               <circle cx="40" cy="40" r="46" fill="#f4b860" opacity=".14" filter="url(#me-blur)"/>
               <g transform="translate(-6 16)"><rect x="140" y="40" width="60" height="4" fill="#5a4636"/><rect x="140" y="86" width="60" height="4" fill="#5a4636"/>
@@ -69,7 +74,7 @@
                 <path d="M146 20h8M162 18h9M146 64h7M164 62h6" stroke="#fff" opacity=".35"/></g>
               <g transform="translate(8 8)"><rect x="0" y="70" width="52" height="4" fill="#5a4636"/><rect x="22" y="46" width="8" height="24" fill="#9b7fd4"/><rect x="31" y="50" width="7" height="20" fill="#f4b860"/><rect x="39" y="44" width="9" height="26" fill="#3c7a5a"/></g>
             </g>
-            <g class="room" data-me="5"><!-- Tinkering: a pegboard and a bare-bulb lamp -->
+            <g class="room" data-me="1"><!-- Tinkering: a pegboard and a bare-bulb lamp -->
               <rect width="200" height="200" fill="#1a2224"/>
               <g transform="translate(-12 14)"><g fill="#00000066"><circle cx="146" cy="30" r="1.6"/><circle cx="160" cy="30" r="1.6"/><circle cx="174" cy="30" r="1.6"/><circle cx="146" cy="44" r="1.6"/><circle cx="174" cy="44" r="1.6"/><circle cx="188" cy="44" r="1.6"/><circle cx="146" cy="58" r="1.6"/><circle cx="160" cy="58" r="1.6"/><circle cx="188" cy="58" r="1.6"/><circle cx="160" cy="86" r="1.6"/><circle cx="174" cy="86" r="1.6"/></g>
                 <path d="M168 42l12 34" stroke="#000" opacity=".4" stroke-width="4" stroke-linecap="round" filter="url(#me-soft)"/>
@@ -88,16 +93,16 @@
             </g>
             <!-- Something from each interest floats beside me -->
             <g class="prop" data-me="0"><g class="bob"><g transform="translate(-6 -2)"><path d="M62 124q9 12 7 34H55q-2-22 7-34z" fill="url(#me-white)"/><path d="M62 124q4 6 5.5 13h-11q1.5-7 5.5-13z" fill="#d0704b"/><circle cx="62" cy="144" r="3.2" fill="#6fa8dc" stroke="#8a95a8"/><circle cx="61" cy="143" r="1" fill="#fff"/><path d="M55 150l-6 8h6zM69 150l6 8h-6z" fill="#d0704b"/></g></g></g>
-            <g class="prop" data-me="1" fill="url(#me-gold)"><g class="bob"><g transform="translate(-6 -2)"><path d="M61 118h2v4h4v2h-4v3h-2v-3h-4v-2h4z"/><path d="M55 129h14l-2 6h-10z"/><path d="M58 135h8l2.5 17h-13z"/><rect x="52" y="151" width="20" height="6" rx="2"/></g></g></g>
-            <g class="prop" data-me="2"><g class="bob"><g transform="translate(-6 -2)"><path d="M62 124l14 8v16l-14 8-14-8v-16z" fill="#7a5fb8"/><path d="M62 131l9 14H53z" fill="#9b7fd4"/><path d="M62 124v7l-14 1zM62 124v7l14 1z" fill="#b8a2e6"/><path d="M48 148l5-3h18l5 3-14 8z" fill="#5e4596"/><text x="62" y="142.5" font-size="6" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700">20</text></g></g></g>
-            <g class="prop" data-me="3"><g class="bob"><g transform="translate(-6 -2)"><path d="M48 124h28q-1 22-14 24-13-2-14-24z" fill="url(#me-gold)"/><ellipse cx="62" cy="125" rx="14" ry="3" fill="#6a1420"/><ellipse cx="59" cy="124.5" rx="5" ry="1" fill="#c8443a" opacity=".6"/><rect x="60" y="147" width="4" height="10" fill="#c8862e"/><circle cx="62" cy="136" r="2.6" fill="#c8443a"/><circle cx="61.3" cy="135.3" r=".8" fill="#fff" opacity=".7"/></g></g></g>
-            <g class="prop" data-me="4"><g class="bob"><g transform="translate(-6 -2)"><path d="M50 134h22l-2 20H52z" fill="url(#me-white)"/><ellipse cx="61" cy="134" rx="11" ry="2" fill="#7a4a2c"/><path d="M72 138q8 0 7 6t-8 6" fill="none" stroke="#d8dee8" stroke-width="3"/><g class="steam" stroke="#ffffff70" stroke-width="2" fill="none" stroke-linecap="round"><path d="M56 128q-3-5 0-9t0-8"/><path d="M65 128q-3-5 0-9t0-8"/></g></g></g></g>
-            <g class="prop" data-me="5"><g class="bob"><g transform="translate(-6 -2)"><g transform="rotate(-8 62 142)"><rect x="44" y="130" width="36" height="24" rx="2.5" fill="#2f8a4a"/><path d="M44 152h36v2H44z" fill="#000" opacity=".3"/><rect x="56" y="136" width="10" height="10" fill="#1b2433"/><rect x="57" y="137" width="8" height="2" fill="#fff" opacity=".15"/><rect x="70" y="140" width="8" height="9" fill="url(#me-white)"/><rect x="46" y="140" width="6" height="6" fill="#1b2433"/><path d="M47 132.5h28" stroke="#f4b860" stroke-width="2" stroke-dasharray="1.5 1.5"/><circle cx="76" cy="134" r="1.2" fill="#ff5a4a"/></g></g></g></g>
+            <g class="prop" data-me="2" fill="url(#me-gold)"><g class="bob"><g transform="translate(-6 -2)"><path d="M61 118h2v4h4v2h-4v3h-2v-3h-4v-2h4z"/><path d="M55 129h14l-2 6h-10z"/><path d="M58 135h8l2.5 17h-13z"/><rect x="52" y="151" width="20" height="6" rx="2"/></g></g></g>
+            <g class="prop" data-me="3"><g class="bob"><g transform="translate(-6 -2)"><path d="M62 124l14 8v16l-14 8-14-8v-16z" fill="#7a5fb8"/><path d="M62 131l9 14H53z" fill="#9b7fd4"/><path d="M62 124v7l-14 1zM62 124v7l14 1z" fill="#b8a2e6"/><path d="M48 148l5-3h18l5 3-14 8z" fill="#5e4596"/><text x="62" y="142.5" font-size="6" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700">20</text></g></g></g>
+            <g class="prop" data-me="4"><g class="bob"><g transform="translate(-6 -2)"><path d="M48 124h28q-1 22-14 24-13-2-14-24z" fill="url(#me-gold)"/><ellipse cx="62" cy="125" rx="14" ry="3" fill="#6a1420"/><ellipse cx="59" cy="124.5" rx="5" ry="1" fill="#c8443a" opacity=".6"/><rect x="60" y="147" width="4" height="10" fill="#c8862e"/><circle cx="62" cy="136" r="2.6" fill="#c8443a"/><circle cx="61.3" cy="135.3" r=".8" fill="#fff" opacity=".7"/></g></g></g>
+            <g class="prop" data-me="5"><g class="bob"><g transform="translate(-6 -2)"><path d="M50 134h22l-2 20H52z" fill="url(#me-white)"/><ellipse cx="61" cy="134" rx="11" ry="2" fill="#7a4a2c"/><path d="M72 138q8 0 7 6t-8 6" fill="none" stroke="#d8dee8" stroke-width="3"/><g class="steam" stroke="#ffffff70" stroke-width="2" fill="none" stroke-linecap="round"><path d="M56 128q-3-5 0-9t0-8"/><path d="M65 128q-3-5 0-9t0-8"/></g></g></g></g>
+            <g class="prop" data-me="1"><g class="bob"><g transform="translate(-6 -2)"><g transform="rotate(-8 62 142)"><rect x="44" y="130" width="36" height="24" rx="2.5" fill="#2f8a4a"/><path d="M44 152h36v2H44z" fill="#000" opacity=".3"/><rect x="56" y="136" width="10" height="10" fill="#1b2433"/><rect x="57" y="137" width="8" height="2" fill="#fff" opacity=".15"/><rect x="70" y="140" width="8" height="9" fill="url(#me-white)"/><rect x="46" y="140" width="6" height="6" fill="#1b2433"/><path d="M47 132.5h28" stroke="#f4b860" stroke-width="2" stroke-dasharray="1.5 1.5"/><circle cx="76" cy="134" r="1.2" fill="#ff5a4a"/></g></g></g></g>
             <!-- light from the room falls on him -->
             <g class="tint" data-me="0"><ellipse cx="160" cy="70" rx="40" ry="60" fill="#6f8fe8" opacity=".14" filter="url(#me-blur)"/></g>
-            <g class="tint" data-me="2"><ellipse cx="40" cy="90" rx="44" ry="60" fill="#ffb347" opacity=".18" filter="url(#me-blur)"/></g>
-            <g class="tint" data-me="3"><ellipse cx="160" cy="80" rx="40" ry="60" fill="#ff6a5a" opacity=".1" filter="url(#me-blur)"/></g>
-            <g class="tint" data-me="5"><ellipse cx="40" cy="70" rx="44" ry="60" fill="#ffd27a" opacity=".16" filter="url(#me-blur)"/></g>
+            <g class="tint" data-me="3"><ellipse cx="40" cy="90" rx="44" ry="60" fill="#ffb347" opacity=".18" filter="url(#me-blur)"/></g>
+            <g class="tint" data-me="4"><ellipse cx="160" cy="80" rx="40" ry="60" fill="#ff6a5a" opacity=".1" filter="url(#me-blur)"/></g>
+            <g class="tint" data-me="1"><ellipse cx="40" cy="70" rx="44" ry="60" fill="#ffd27a" opacity=".16" filter="url(#me-blur)"/></g>
           </g>
         </svg>
         <h1>Hi, I'm Roy.</h1>
@@ -115,7 +120,7 @@
     <!-- One "system" per interest; a random one is shown, click to cycle. -->
     <figure class="scenes" title="Click for another">
       <!-- Space: our small backyard around Sol -->
-      <svg class="scene active" data-title="Space" viewBox="-160 -160 320 320" aria-hidden="true">
+      <svg class="scene active" data-title="Space" data-role="space explorer" viewBox="-160 -160 320 320" aria-hidden="true">
         <defs><radialGradient id="g-space"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#f4b860"/><stop offset="1" stop-color="#f4b86000"/></radialGradient></defs>
         <circle r="40" fill="url(#g-space)"/>
         <circle r="16" fill="#ffd27a"/>
@@ -127,8 +132,35 @@
         <g class="orb o5"><circle cx="145" r="10" fill="#d9b48f"/><ellipse cx="145" rx="17" ry="4" fill="none" stroke="#e8d3b5" stroke-width="1.5"/></g>
       </svg>
 
+      <!-- Tinkering: a little board with a gear, an LED, wifi and a spark in orbit -->
+      <svg class="scene" data-title="Tinkering" data-role="developer &amp; tinkerer" viewBox="-160 -160 320 320" aria-hidden="true">
+        <defs><radialGradient id="g-tink"><stop offset="0" stop-color="#6aa36f"/><stop offset="1" stop-color="#6aa36f00"/></radialGradient></defs>
+        <circle r="62" fill="url(#g-tink)" opacity=".4"/>
+        <rect x="-36" y="-24" width="72" height="48" rx="4" fill="#2f7a4f" stroke="#9fd3a8" stroke-width="1"/>
+        <rect x="-10" y="-8" width="20" height="20" rx="2" fill="#1b1f2a"/>
+        <g fill="#f4b860"><circle cx="-28" cy="-18" r="1.6"/><circle cx="-22" cy="-18" r="1.6"/><circle cx="-16" cy="-18" r="1.6"/><circle cx="-10" cy="-18" r="1.6"/><circle cx="-4" cy="-18" r="1.6"/><circle cx="2" cy="-18" r="1.6"/><circle cx="8" cy="-18" r="1.6"/><circle cx="14" cy="-18" r="1.6"/></g>
+        <rect x="20" y="0" width="12" height="16" rx="1" fill="#b9c0cc"/>
+        <g class="orbits"><g class="spin"><circle r="65"/><circle r="95"/><circle r="125"/><circle r="150"/></g></g>
+        <g class="orb o2"><g class="spin"><circle cx="65" r="6" fill="none" stroke="#b9a99a" stroke-width="5" stroke-dasharray="3 2.2"/><circle cx="65" r="3" fill="#b9a99a"/></g></g>
+        <!-- LED, side view: dome, rim and two legs (the longer one is the anode) -->
+        <g class="orb o3"><g class="spin">
+          <circle cx="95" cy="-5" r="10" fill="#e05a6a" opacity=".2"/>
+          <path d="M92 8V13M98 8V16" stroke="#b9c0cc" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M90 6V-5A5 5 0 0 1 100-5V6Z" fill="#e05a6a"/>
+          <rect x="89" y="5" width="12" height="2.5" rx=".8" fill="#c0485a"/>
+          <path d="M92-6A3 3 0 0 1 94-9" stroke="#ffd0d6" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        </g></g>
+        <g class="orb o4"><g class="spin"><path d="M117-2A11 11 0 0 1 133-2M120 2A6 6 0 0 1 130 2" fill="none" stroke="#6fa8dc" stroke-width="2" stroke-linecap="round"/><circle cx="125" cy="6" r="1.8" fill="#6fa8dc"/></g></g>
+        <!-- terminal -->
+        <g class="orb o5"><g class="spin">
+          <rect x="138" y="-10" width="25" height="19" rx="3" fill="#1b1f2a" stroke="#9fd3a8" stroke-width="1.2"/>
+          <path d="M138-5H163" stroke="#9fd3a8" stroke-width=".8"/>
+          <path d="M142-1 146 2 142 5M148 5H154" fill="none" stroke="#9fd3a8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g></g>
+      </svg>
+
       <!-- Board games with lore: an island, with dice, a meeple and a card in orbit -->
-      <svg class="scene" data-title="Board games with a theme" viewBox="-160 -160 320 320" aria-hidden="true">
+      <svg class="scene" data-title="Board games with a theme" data-role="board game team player" viewBox="-160 -160 320 320" aria-hidden="true">
         <defs>
           <radialGradient id="g-board"><stop offset="0" stop-color="#5fa8d3"/><stop offset="1" stop-color="#5fa8d300"/></radialGradient>
           <polygon id="hex" points="0,-17 14.7,-8.5 14.7,8.5 0,17 -14.7,8.5 -14.7,-8.5"/>
@@ -155,7 +187,7 @@
       </svg>
 
       <!-- Tabletop RPGs: a d20 with smaller dice in orbit -->
-      <svg class="scene" data-title="Tabletop RPGs" viewBox="-160 -160 320 320" aria-hidden="true">
+      <svg class="scene" data-title="Tabletop RPGs" data-role="part-time wizard" viewBox="-160 -160 320 320" aria-hidden="true">
         <defs><radialGradient id="g-rpg"><stop offset="0" stop-color="#f4b860"/><stop offset="1" stop-color="#f4b86000"/></radialGradient></defs>
         <circle r="60" fill="url(#g-rpg)" opacity=".35"/>
         <g fill="none" stroke="#f4b860" stroke-width="2" stroke-linejoin="round">
@@ -172,7 +204,7 @@
       </svg>
 
       <!-- Story-driven games: a gamepad with a heart, a star and a coin in orbit -->
-      <svg class="scene" data-title="Story-driven games" viewBox="-160 -160 320 320" aria-hidden="true">
+      <svg class="scene" data-title="Story-driven games" data-role="gamer" viewBox="-160 -160 320 320" aria-hidden="true">
         <defs>
           <radialGradient id="g-game"><stop offset="0" stop-color="#b48ee0"/><stop offset="1" stop-color="#b48ee000"/></radialGradient>
           <polygon id="star" points="0,-7 1.76,-2.43 6.66,-2.16 2.85,0.93 4.11,5.66 0,3 -4.11,5.66 -2.85,0.93 -6.66,-2.16 -1.76,-2.43"/>
@@ -211,7 +243,7 @@
       </svg>
 
       <!-- A good story: an open book with a star, the moon, a quill and a speech bubble -->
-      <svg class="scene" data-title="A good story, anywhere" viewBox="-160 -160 320 320" aria-hidden="true">
+      <svg class="scene" data-title="A good story, anywhere" data-role="connoisseur of stories" viewBox="-160 -160 320 320" aria-hidden="true">
         <defs>
           <radialGradient id="g-book"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#fff3c400"/></radialGradient>
           <polygon id="star2" points="0,-7 1.76,-2.43 6.66,-2.16 2.85,0.93 4.11,5.66 0,3 -4.11,5.66 -2.85,0.93 -6.66,-2.16 -1.76,-2.43"/>
@@ -236,33 +268,6 @@
         <g class="orb o5"><g class="spin"><rect x="139" y="-9" width="24" height="15" rx="4" fill="#6fa8dc"/><path d="M144 6 142 11 149 6Z" fill="#6fa8dc"/><path d="M144-3H158M144 1H153" stroke="#dbe9f6" stroke-width="1.3"/></g></g>
       </svg>
 
-      <!-- Tinkering: a little board with a gear, an LED, wifi and a spark in orbit -->
-      <svg class="scene" data-title="Tinkering" viewBox="-160 -160 320 320" aria-hidden="true">
-        <defs><radialGradient id="g-tink"><stop offset="0" stop-color="#6aa36f"/><stop offset="1" stop-color="#6aa36f00"/></radialGradient></defs>
-        <circle r="62" fill="url(#g-tink)" opacity=".4"/>
-        <rect x="-36" y="-24" width="72" height="48" rx="4" fill="#2f7a4f" stroke="#9fd3a8" stroke-width="1"/>
-        <rect x="-10" y="-8" width="20" height="20" rx="2" fill="#1b1f2a"/>
-        <g fill="#f4b860"><circle cx="-28" cy="-18" r="1.6"/><circle cx="-22" cy="-18" r="1.6"/><circle cx="-16" cy="-18" r="1.6"/><circle cx="-10" cy="-18" r="1.6"/><circle cx="-4" cy="-18" r="1.6"/><circle cx="2" cy="-18" r="1.6"/><circle cx="8" cy="-18" r="1.6"/><circle cx="14" cy="-18" r="1.6"/></g>
-        <rect x="20" y="0" width="12" height="16" rx="1" fill="#b9c0cc"/>
-        <g class="orbits"><g class="spin"><circle r="65"/><circle r="95"/><circle r="125"/><circle r="150"/></g></g>
-        <g class="orb o2"><g class="spin"><circle cx="65" r="6" fill="none" stroke="#b9a99a" stroke-width="5" stroke-dasharray="3 2.2"/><circle cx="65" r="3" fill="#b9a99a"/></g></g>
-        <!-- LED, side view: dome, rim and two legs (the longer one is the anode) -->
-        <g class="orb o3"><g class="spin">
-          <circle cx="95" cy="-5" r="10" fill="#e05a6a" opacity=".2"/>
-          <path d="M92 8V13M98 8V16" stroke="#b9c0cc" stroke-width="1.4" stroke-linecap="round"/>
-          <path d="M90 6V-5A5 5 0 0 1 100-5V6Z" fill="#e05a6a"/>
-          <rect x="89" y="5" width="12" height="2.5" rx=".8" fill="#c0485a"/>
-          <path d="M92-6A3 3 0 0 1 94-9" stroke="#ffd0d6" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-        </g></g>
-        <g class="orb o4"><g class="spin"><path d="M117-2A11 11 0 0 1 133-2M120 2A6 6 0 0 1 130 2" fill="none" stroke="#6fa8dc" stroke-width="2" stroke-linecap="round"/><circle cx="125" cy="6" r="1.8" fill="#6fa8dc"/></g></g>
-        <!-- terminal -->
-        <g class="orb o5"><g class="spin">
-          <rect x="138" y="-10" width="25" height="19" rx="3" fill="#1b1f2a" stroke="#9fd3a8" stroke-width="1.2"/>
-          <path d="M138-5H163" stroke="#9fd3a8" stroke-width=".8"/>
-          <path d="M142-1 146 2 142 5M148 5H154" fill="none" stroke="#9fd3a8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-        </g></g>
-      </svg>
-
       <figcaption>Centre of gravity: <b>Space</b></figcaption>
     </figure>
   </header>
@@ -278,6 +283,13 @@
             RoverBook started because NASA's photo API was there and I wanted to build something space-related.</p>
         </article>
         <article data-scene="1">
+          <svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+          <h3>Tinkering</h3>
+          <p>Raspberry Pis, home automation and small tools that make daily life a bit easier. Most of my
+            side projects start with "could I build this myself?", like a little e-ink display that
+            shows our energy use at home.</p>
+        </article>
+        <article data-scene="2">
           <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.3" class="dot"/><circle cx="16" cy="16" r="1.3" class="dot"/><circle cx="12" cy="12" r="1.3" class="dot"/></svg>
           <h3>Board games with a theme</h3>
           <p>Games where the theme tells a story instead of just decorating the scoring. Co-op is my
@@ -285,32 +297,25 @@
             world with its own history, a board that changes as you play, and the moment a plan falls
             apart and everyone has to improvise.</p>
         </article>
-        <article data-scene="2">
+        <article data-scene="3">
           <svg viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M12 6 17 15H7z"/></svg>
           <h3>Tabletop RPGs</h3>
           <p>D&amp;D and Daggerheart, around a table with friends. It's collaborative storytelling with a
             healthy dose of improv: nobody knows where the story goes until the dice and the players
             take it there.</p>
         </article>
-        <article data-scene="3">
+        <article data-scene="4">
           <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11" r="1" class="dot"/><circle cx="18" cy="14" r="1" class="dot"/></svg>
           <h3>Story-driven games</h3>
           <p>If it has a good narrative, I'm in. From saving existence itself, to automating sprawling
             factories, to cosy pixel-art games about a quiet life: as long as there's a story pulling
             me forward.</p>
         </article>
-        <article data-scene="4">
+        <article data-scene="5">
           <svg viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"/></svg>
           <h3>A good story, anywhere</h3>
           <p>Books, series, films, a campaign that goes off the rails. A good story pulls me in wherever I
             find it, and it's the common thread through almost everything on this page.</p>
-        </article>
-        <article data-scene="5">
-          <svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
-          <h3>Tinkering</h3>
-          <p>Raspberry Pis, home automation and small tools that make daily life a bit easier. Most of my
-            side projects start with "could I build this myself?", like a little e-ink display that
-            shows our energy use at home.</p>
         </article>
       </div>
     </section>
@@ -331,6 +336,15 @@
     const scenes = [...document.querySelectorAll('.scene')];
     const caption = document.querySelector('.scenes b');
     const cards = [...document.querySelectorAll('[data-scene]')];
+    // The sticky bar gets its own copy of the avatar (with its own ids) and a role per scene.
+    const bar = document.querySelector('.bar');
+    const role = bar.querySelector('.role');
+    bar.querySelector('.bar-me').innerHTML = document.querySelector('.me').outerHTML
+      .replace(/me-([\w-]+)/g, 'bar-$1').replace('role="img"', 'aria-hidden="true"');
+    new IntersectionObserver(([hello]) => {
+      bar.classList.toggle('shown', !hello.isIntersecting);
+      bar.inert = hello.isIntersecting;
+    }).observe(document.querySelector('.hello'));
     const looks = [...document.querySelectorAll('[data-me]')];
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const fromHash = Number(location.hash.match(/^#scene-(\d+)$/)?.[1]);
@@ -344,6 +358,10 @@
       caption.textContent = scenes[i].dataset.title;
       cards.forEach((c) => c.classList.toggle('current', Number(c.dataset.scene) === i));
       looks.forEach((l) => l.classList.toggle('on', Number(l.dataset.me) === i));
+      role.textContent = scenes[i].dataset.role;
+      role.classList.remove('rise');
+      void role.offsetWidth; // restart the animation
+      role.classList.add('rise');
     }
     function play() {
       clearInterval(timer);
