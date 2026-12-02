@@ -39,3 +39,17 @@ order of the interest cards (`data-scene`); `npm test` checks this.
 The avatar next to the greeting (my old silhouette) sits in a room with a prop per interest (`data-me`).
 As soon as the page scrolls, the avatar, greeting and tagline morph into a frosted bar at the top, with the
 scene's `data-role` ("part-time wizard", "space explorer", …) under my name.
+
+## Interest topics (planned)
+
+To link a project to an interest, give the repo one or more of these GitHub topics.
+The site doesn't use them yet; they are pinned so repos can be tagged ahead of time.
+
+| Interest | Topic |
+|---|---|
+| Space | `space` |
+| Tinkering | `tinkering` |
+| Board games with a theme | `board-games` |
+| Tabletop RPGs | `tabletop-rpg` |
+| Story-driven games | `story-games` |
+| A good story, anywhere | `storytelling` |

@@ -16,3 +16,5 @@ Roy's personal homepage (GitHub Pages user site). See README.md for how it is bu
 - Keep `src/template.html` scene order in sync with the interest cards' `data-scene` and the avatar's
   `data-me` indices (test/template.test.mjs guards this). Each scene needs a `data-title` and `data-role`.
 - No realistic or drawn likeness of Roy's face online; the avatar is the silhouette from the first site.
+- Interest topics are pinned (generic names, see README): space, tinkering, board-games, tabletop-rpg,
+  story-games, storytelling. Use exactly these when building the repo-to-interest feature.
