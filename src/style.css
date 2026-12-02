@@ -46,7 +46,7 @@ a { color: var(--accent); }
 /* Frosted bar that takes over the avatar, greeting and tagline as soon as the page scrolls. */
 .bar { position: fixed; inset: 0 0 auto; z-index: 10; display: flex; align-items: center; gap: .75rem;
   padding: .45rem max(1.5rem, calc((100% - 65rem) / 2)); color: var(--text); text-decoration: none;
-  background: #0b0e17a6; backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  background: #0b0e17a6; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line); transform: translateY(-110%); transition: transform .45s cubic-bezier(.2, .8, .2, 1); }
 .scrolled .bar { transform: none; }
 /* Morph: each pair shares a name, held by the hero before scrolling and by the bar after. */
@@ -99,6 +99,9 @@ a { color: var(--accent); }
 @keyframes bob { from { transform: translateY(2px) rotate(-3deg); } to { transform: translateY(-3px) rotate(3deg); } }
 @keyframes pulse { to { opacity: .45; } }
 @media (prefers-reduced-motion: reduce) { .me *, .me [data-me] { animation: none; transition: none; } }
+/* Nothing animates where it can't be seen: other interests' rooms, the hero avatar while it lives in
+   the bar (and the bar's copy while it doesn't), and the solar system once it is scrolled away. */
+.me [data-me]:not(.on) *, .scrolled .hello .me *, body:not(.scrolled) .bar .me *, .scenes.away * { animation-play-state: paused; }
 h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; line-height: 1.1; }
 .tagline { color: var(--accent); font-size: 1.25rem; margin: .5rem 0 1.25rem; }
 .intro p:not(.tagline) { color: #c4cad8; max-width: 34rem; }
