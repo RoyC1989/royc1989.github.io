@@ -6,8 +6,8 @@ Live at <https://royc1989.github.io/>.
 ## How it works
 
 - `src/template.html` holds all the text and the interest illustrations. Edit it like a normal web page.
-- `src/style.css` is the styling.
-- `scripts/build.mjs` fetches my public GitHub repos and writes `dist/` (the page plus its stylesheet).
+- `src/style.css` is the styling; `src/favicon.svg` is the tab icon.
+- `scripts/build.mjs` fetches my public GitHub repos and writes `dist/` (the page, its stylesheet and the favicon).
   The pure helpers live in `scripts/site.mjs`; tests are in `test/`.
 - A GitHub Action tests, builds and deploys on every push to `main` and once a day,
   so new repos and activity show up without touching this repo.

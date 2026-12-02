@@ -29,5 +29,7 @@ for (const repo of repos) {
 await mkdir(dist, { recursive: true });
 const template = await readFile(new URL('template.html', src), 'utf8');
 await writeFile(new URL('index.html', dist), renderPage(template, repos));
-await copyFile(new URL('style.css', src), new URL('style.css', dist));
+for (const asset of ['style.css', 'favicon.svg']) {
+  await copyFile(new URL(asset, src), new URL(asset, dist));
+}
 console.log(`Built dist/ with ${repos.length} project(s).`);
