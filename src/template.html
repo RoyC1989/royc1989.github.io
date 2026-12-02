@@ -342,24 +342,36 @@
     const role = bar.querySelector('.role');
     bar.querySelector('.bar-me').innerHTML = document.querySelector('.me').outerHTML
       .replace(/me-([\w-]+)/g, 'bar-$1').replace('role="img"', 'aria-hidden="true"');
-    // As soon as the page scrolls, the avatar, name and tagline morph into the bar
-    // (a view transition where supported, a plain slide elsewhere) and back when scrolling up.
-    const vt = 'startViewTransition' in document;
-    document.documentElement.classList.toggle('vt', vt);
-    function scrolled(on) {
-      if (document.body.classList.contains('scrolled') === on) return;
-      const apply = () => { document.body.classList.toggle('scrolled', on); bar.inert = !on; };
-      if (vt && !calm) document.startViewTransition(apply); else apply();
-    }
-    // A dead zone between 4px and 24px stops small scroll jitter from flipping the bar back and forth.
-    const check = () => { if (scrollY > 24) scrolled(true); else if (scrollY < 4) scrolled(false); };
-    addEventListener('scroll', check, { passive: true });
-    check();
     const looks = [...document.querySelectorAll('[data-me]')];
     const fromHash = Number(location.hash.match(/^#scene-(\d+)$/)?.[1]);
     let current = Number.isInteger(fromHash) && scenes[fromHash] ? fromHash
       : Math.floor(Math.random() * scenes.length);
     let timer;
+
+    // As soon as the page scrolls, the avatar, name and tagline morph into the bar
+    // (a view transition where supported, a plain slide elsewhere) and back when scrolling up.
+    // The tagline travels as itself, then turns into the scene's role once it has landed.
+    const vt = 'startViewTransition' in document;
+    document.documentElement.classList.toggle('vt', vt);
+    const tagline = document.querySelector('.tagline').textContent;
+    const isScrolled = () => document.body.classList.contains('scrolled');
+    function setRole(text) {
+      role.textContent = text;
+      role.classList.remove('rise');
+      void role.offsetWidth; // restart the animation
+      role.classList.add('rise');
+    }
+    function scrolled(on) {
+      if (isScrolled() === on) return;
+      const apply = () => { document.body.classList.toggle('scrolled', on); bar.inert = !on; };
+      if (!vt || calm) { apply(); if (on) role.textContent = scenes[current].dataset.role; return; }
+      role.classList.remove('rise');
+      role.textContent = tagline; // same text on both ends, so the morph is a clean shrink or grow
+      const transition = document.startViewTransition(apply);
+      if (on) transition.finished.then(() => { if (isScrolled()) setRole(scenes[current].dataset.role); });
+    }
+    // A dead zone between 4px and 24px stops small scroll jitter from flipping the bar back and forth.
+    const check = () => { if (scrollY > 24) scrolled(true); else if (scrollY < 4) scrolled(false); };
 
     function show(i) {
       current = i;
@@ -367,10 +379,7 @@
       caption.textContent = scenes[i].dataset.title;
       cards.forEach((c) => c.classList.toggle('current', Number(c.dataset.scene) === i));
       looks.forEach((l) => l.classList.toggle('on', Number(l.dataset.me) === i));
-      role.textContent = scenes[i].dataset.role;
-      role.classList.remove('rise');
-      void role.offsetWidth; // restart the animation
-      role.classList.add('rise');
+      if (isScrolled()) setRole(scenes[i].dataset.role);
     }
     function play() {
       clearInterval(timer);
@@ -380,6 +389,8 @@
 
     show(current);
     play();
+    addEventListener('scroll', check, { passive: true });
+    check();
     document.querySelector('.scenes').addEventListener('click', () => { show((current + 1) % scenes.length); play(); });
     cards.forEach((card) => {
       card.addEventListener('mouseenter', () => { pause(); show(Number(card.dataset.scene)); });

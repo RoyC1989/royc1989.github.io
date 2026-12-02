@@ -72,8 +72,8 @@ a { color: var(--accent); }
 @keyframes bar-in { from { transform: translateY(-100%); opacity: 0; } }
 .bar-me { display: flex; }
 .bar .me { width: 2.75rem; height: 2.75rem; box-shadow: 0 0 0 1.5px #f4b86040; }
-.bar-text { display: grid; line-height: 1.25; }
-.role { color: var(--accent); font-size: .85rem; }
+.bar-text { display: grid; line-height: 1.25; min-width: 0; }
+.role { color: var(--accent); font-size: .85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .role.rise { animation: rise .6s ease; }
 @keyframes rise { from { opacity: 0; transform: translateY(.5em); } }
 @media (prefers-reduced-motion: reduce) { .bar { transition: none; } .role.rise { animation: none; } }
