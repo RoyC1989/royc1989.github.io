@@ -342,7 +342,7 @@
     const role = bar.querySelector('.role');
     bar.querySelector('.bar-me').innerHTML = document.querySelector('.me').outerHTML
       .replace(/me-([\w-]+)/g, 'bar-$1').replace('role="img"', 'aria-hidden="true"');
-    // When the greeting reaches the top, the avatar, name and tagline morph into the bar
+    // As soon as the page scrolls, the avatar, name and tagline morph into the bar
     // (a view transition where supported, a plain slide elsewhere) and back when scrolling up.
     const vt = 'startViewTransition' in document;
     document.documentElement.classList.toggle('vt', vt);
@@ -351,8 +351,9 @@
       const apply = () => { document.body.classList.toggle('scrolled', on); bar.inert = !on; };
       if (vt && !calm) document.startViewTransition(apply); else apply();
     }
-    new IntersectionObserver(([hello]) => scrolled(!hello.isIntersecting), { rootMargin: '-64px 0px 0px 0px' })
-      .observe(document.querySelector('.hello'));
+    const check = () => scrolled(scrollY > 8);
+    addEventListener('scroll', check, { passive: true });
+    check();
     const looks = [...document.querySelectorAll('[data-me]')];
     const fromHash = Number(location.hash.match(/^#scene-(\d+)$/)?.[1]);
     let current = Number.isInteger(fromHash) && scenes[fromHash] ? fromHash

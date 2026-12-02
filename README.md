@@ -37,5 +37,5 @@ The page cycles through them, hovering an interest card shows its own, and click
 order of the interest cards (`data-scene`); `npm test` checks this.
 
 The avatar next to the greeting (my old silhouette) sits in a room with a prop per interest (`data-me`).
-Once the greeting scrolls away, a frosted bar at the top keeps the avatar in view, with the
+As soon as the page scrolls, the avatar, greeting and tagline morph into a frosted bar at the top, with the
 scene's `data-role` ("part-time wizard", "space explorer", …) under my name.

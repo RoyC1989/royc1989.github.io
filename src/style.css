@@ -43,7 +43,7 @@ a { color: var(--accent); }
   padding-top: 4rem;
   padding-bottom: 2rem;
 }
-/* Frosted bar that appears once the greeting reaches the top, so the avatar stays in sight. */
+/* Frosted bar that takes over the avatar, greeting and tagline as soon as the page scrolls. */
 .bar { position: fixed; inset: 0 0 auto; z-index: 10; display: flex; align-items: center; gap: .75rem;
   padding: .45rem max(1.5rem, calc((100% - 65rem) / 2)); color: var(--text); text-decoration: none;
   background: #0b0e17a6; backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
@@ -53,9 +53,12 @@ a { color: var(--accent); }
 .hello .me, .scrolled .bar .me { view-transition-name: avatar; }
 .hello h1, .scrolled .bar-text b { view-transition-name: hello; }
 .tagline, .scrolled .role { view-transition-name: tagline; }
-.scrolled :is(.hello .me, .hello h1, .tagline) { view-transition-name: none; }
+.scrolled :is(.hello .me, .hello h1, .tagline) { view-transition-name: none; visibility: hidden; } /* they live in the bar now */
 .scrolled .bar { view-transition-name: bar; }
 .vt .bar { transition: none; } /* the view transition animates it instead */
+/* The moving pieces fly in front of the frosted bar, not behind it. */
+::view-transition-group(bar) { z-index: 1; }
+::view-transition-group(avatar), ::view-transition-group(hello), ::view-transition-group(tagline) { z-index: 2; }
 ::view-transition-group(*) { animation-duration: .5s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
 /* Text scales by its height so it shrinks into place instead of stretching. */
 ::view-transition-old(hello), ::view-transition-new(hello),
