@@ -67,8 +67,9 @@ a { color: var(--accent); }
 /* Text scales by its height so it shrinks into place instead of stretching. */
 ::view-transition-old(hello), ::view-transition-new(hello),
 ::view-transition-old(tagline), ::view-transition-new(tagline) { height: 100%; width: auto; }
-::view-transition-new(bar):only-child { animation: bar-in .5s cubic-bezier(.2, .8, .2, 1); }
-::view-transition-old(bar):only-child { animation: bar-in .4s ease reverse; }
+::view-transition-new(bar):only-child { animation: bar-in .5s cubic-bezier(.2, .8, .2, 1) both; }
+/* Same length as the whole transition and held at the end, or the bar pops back for a moment. */
+::view-transition-old(bar):only-child { animation: bar-in .5s ease reverse both; }
 @keyframes bar-in { from { transform: translateY(-100%); opacity: 0; } }
 .bar-me { display: flex; }
 .bar .me { width: 2.75rem; height: 2.75rem; box-shadow: 0 0 0 1.5px #f4b86040; }
@@ -202,5 +203,11 @@ footer { color: var(--muted); font-size: .85rem; padding-top: 1rem; padding-bott
     overflow: hidden; align-content: center; justify-items: center; }
   .scene { width: min(36rem, 150vw); }
   .scenes figcaption { display: none; }
+  /* As a backdrop the systems turn at a quarter of the speed: still alive, but calm. */
+  .o1 { animation-duration: 32s; } .o1 .spin { animation-duration: 24s; }
+  .o2 { animation-duration: 56s; animation-delay: -20s; } .o2 .spin { animation-duration: 44s; }
+  .o3 { animation-duration: 88s; animation-delay: -36s; } .o3 .spin { animation-duration: 68s; }
+  .o4 { animation-duration: 144s; animation-delay: -80s; } .o4 .spin { animation-duration: 36s; }
+  .o5 { animation-duration: 280s; animation-delay: -48s; } .o5 .spin { animation-duration: 100s; }
   .intro { position: relative; z-index: 1; }
 }
