@@ -172,7 +172,7 @@
         </g></g>
       </svg>
 
-      <figcaption>Orbiting today: <b>Space</b></figcaption>
+      <figcaption>Center of gravity: <b>Space</b></figcaption>
     </figure>
   </header>
 
@@ -239,6 +239,7 @@
     // click the illustration to skip ahead. #scene-N picks a start scene.
     const scenes = [...document.querySelectorAll('.scene')];
     const caption = document.querySelector('.scenes b');
+    const cards = [...document.querySelectorAll('[data-scene]')];
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const fromHash = Number(location.hash.match(/^#scene-(\d+)$/)?.[1]);
     let current = Number.isInteger(fromHash) && scenes[fromHash] ? fromHash
@@ -249,6 +250,7 @@
       current = i;
       scenes.forEach((s, j) => s.classList.toggle('active', j === i));
       caption.textContent = scenes[i].dataset.title;
+      cards.forEach((c) => c.classList.toggle('current', Number(c.dataset.scene) === i));
     }
     function play() {
       clearInterval(timer);
@@ -259,7 +261,7 @@
     show(current);
     play();
     document.querySelector('.scenes').addEventListener('click', () => { show((current + 1) % scenes.length); play(); });
-    document.querySelectorAll('[data-scene]').forEach((card) => {
+    cards.forEach((card) => {
       card.addEventListener('mouseenter', () => { pause(); show(Number(card.dataset.scene)); });
       card.addEventListener('mouseleave', play);
     });

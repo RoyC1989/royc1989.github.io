@@ -107,6 +107,9 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
   transition: transform .15s, border-color .15s;
 }
 .interests article:hover, .card:hover { transform: translateY(-3px); border-color: #f4b86055; }
+/* The interest whose system is in the hero glows softly. */
+.interests article { transition: transform .15s, border-color .8s, box-shadow .8s; }
+.interests article.current { border-color: #f4b86040; box-shadow: 0 0 28px -8px #f4b86066; }
 .interests svg {
   width: 2rem; height: 2rem; fill: none; stroke: var(--accent);
   stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round;
