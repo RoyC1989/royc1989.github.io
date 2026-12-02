@@ -45,9 +45,23 @@ a { color: var(--accent); }
 }
 /* Drawn headshot next to the greeting; its surroundings swap with the hero scene. */
 .hello { display: flex; align-items: center; gap: 1.1rem; }
-.me { width: 5.5rem; height: 5.5rem; flex: none; border-radius: 50%; box-shadow: 0 0 0 2px #f4b86040, 0 0 24px -6px #f4b86066; }
-.me [data-me] { opacity: 0; transition: opacity .9s ease; }
-.me [data-me].on { opacity: 1; }
+.me { width: 6.5rem; height: 6.5rem; flex: none; border-radius: 50%; box-shadow: 0 0 0 2px #f4b86040, 0 0 24px -6px #f4b86066; }
+/* On a swap the room drifts into focus and the new object is raised into his hand. */
+.me [data-me] { opacity: 0; transition: opacity .9s ease, transform 1.3s cubic-bezier(.2, .8, .2, 1); }
+.me .room { transform-origin: 100px 100px; transform: scale(1.15); }
+.me .prop { transform-box: fill-box; transform-origin: 50% 100%; transform: translateY(26px) rotate(-14deg); }
+.me .prop.on { transition-delay: .3s; }
+.me [data-me].on { opacity: 1; transform: none; }
+/* Small signs of life: candle flicker, rising steam, glowing lamps, twinkling stars. */
+.me .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 1.6s ease-in-out infinite alternate; }
+.me .steam path { animation: steam 3s ease-in-out infinite; }
+.me .steam path + path { animation-delay: -1.5s; }
+.me .pulse { animation: pulse 3.5s ease-in-out infinite alternate; }
+.me .twinkle circle:nth-child(odd) { animation: pulse 2.4s ease-in-out infinite alternate; }
+@keyframes flicker { 50% { transform: scale(.9, 1.08) skewX(3deg); } to { transform: scale(1.05, .94) skewX(-2deg); } }
+@keyframes steam { from { opacity: 0; transform: translateY(4px); } 40% { opacity: 1; } to { opacity: 0; transform: translateY(-6px); } }
+@keyframes pulse { to { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .me *, .me [data-me] { animation: none; transition: none; } }
 h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; line-height: 1.1; }
 .tagline { color: var(--accent); font-size: 1.25rem; margin: .5rem 0 1.25rem; }
 .intro p:not(.tagline) { color: #c4cad8; max-width: 34rem; }
