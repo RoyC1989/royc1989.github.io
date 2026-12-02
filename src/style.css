@@ -188,6 +188,12 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 footer { color: var(--muted); font-size: .85rem; padding-top: 1rem; padding-bottom: 3rem; }
 
 @media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; padding-top: 2.5rem; }
-  .scenes { max-width: 16rem; order: -1; }
+  .hero { grid-template-columns: 1fr; padding-top: 2.5rem; position: relative; }
+  /* The solar system becomes a faint backdrop behind the greeting instead of a block above it,
+     so the greeting starts near the top and its morph into the bar is a short hop. */
+  .scenes { position: absolute; inset: 0; max-width: none; z-index: 0; opacity: .3; pointer-events: none;
+    overflow: hidden; align-content: center; justify-items: center; }
+  .scene { width: min(36rem, 150vw); }
+  .scenes figcaption { display: none; }
+  .intro { position: relative; z-index: 1; }
 }
