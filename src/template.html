@@ -37,7 +37,7 @@
       </svg>
 
       <!-- Board games with lore: an island, with dice, a meeple and a card in orbit -->
-      <svg class="scene" data-title="Board games with lore" viewBox="-160 -160 320 320" aria-hidden="true">
+      <svg class="scene" data-title="Board games with a theme" viewBox="-160 -160 320 320" aria-hidden="true">
         <defs>
           <radialGradient id="g-board"><stop offset="0" stop-color="#5fa8d3"/><stop offset="1" stop-color="#5fa8d300"/></radialGradient>
           <polygon id="hex" points="0,-17 14.7,-8.5 14.7,8.5 0,17 -14.7,8.5 -14.7,-8.5"/>
@@ -49,18 +49,18 @@
         <g class="orbits"><circle r="70"/><circle r="102"/><circle r="138"/></g>
         <g class="orb o2"><rect x="62" y="-8" width="16" height="16" rx="3" fill="#e8e0d0"/><circle cx="66" cy="-4" r="1.6" fill="#333"/><circle cx="70" r="1.6" fill="#333"/><circle cx="74" cy="4" r="1.6" fill="#333"/></g>
         <!-- chess king -->
-        <g class="orb o4" fill="#e8e0d0">
+        <g class="orb o4" fill="#e8e0d0"><g class="upright">
           <rect x="101" y="-17" width="2" height="7"/><rect x="98.5" y="-14.5" width="7" height="2"/>
           <path d="M95-9H109L106-3H98Z"/><path d="M98-2H106L108 8H96Z"/>
           <rect x="93" y="8" width="18" height="3.5" rx="1.2"/>
-        </g>
+        </g></g>
         <!-- a small hand of cards -->
-        <g class="orb o5" stroke="#0b0e17" stroke-width=".8">
+        <g class="orb o5" stroke="#0b0e17" stroke-width=".8"><g class="upright">
           <rect x="132" y="-12" width="12" height="18" rx="2" fill="#6fa8dc" transform="rotate(-18 138 10)"/>
           <rect x="132" y="-12" width="12" height="18" rx="2" fill="#e05a6a"/>
           <rect x="132" y="-12" width="12" height="18" rx="2" fill="#e8e0d0" transform="rotate(18 138 10)"/>
           <circle cx="141.5" cy="-5" r="2" fill="#e05a6a" stroke="none" transform="rotate(18 138 10)"/>
-        </g>
+        </g></g>
       </svg>
 
       <!-- Tabletop RPGs: a d20 with smaller dice in orbit -->
@@ -96,20 +96,27 @@
         <rect x="-4" y="18" width="8" height="8" fill="#2a3045"/>
         <rect x="-16" y="26" width="32" height="3.5" rx="1.7" fill="#3a4260"/>
         <g class="orbits"><circle r="62"/><circle r="95"/><circle r="125"/><circle r="150"/></g>
-        <g class="orb o2"><path d="M62 6C52-2 54-10 59-10 61-10 62-8 62-7 62-8 63-10 65-10 70-10 72-2 62 6Z" fill="#e05a6a"/></g>
+        <g class="orb o2"><g class="upright"><path d="M62 6C52-2 54-10 59-10 61-10 62-8 62-7 62-8 63-10 65-10 70-10 72-2 62 6Z" fill="#e05a6a"/></g></g>
         <!-- controller -->
-        <g class="orb o3">
+        <g class="orb o3"><g class="upright">
           <rect x="82" y="-8" width="26" height="15" rx="7.5" fill="#2a3045" stroke="#f4b860" stroke-width="1.5"/>
           <path d="M86.5-.5h6M89.5-3.5v6" stroke="#f4b860" stroke-width="1.6" stroke-linecap="round"/>
           <circle cx="100" cy="-2" r="1.6" fill="#e05a6a"/><circle cx="103.5" cy="1.5" r="1.6" fill="#6fa8dc"/>
-        </g>
+        </g></g>
         <!-- wand -->
         <g class="orb o4">
           <path d="M117 10 130-5" stroke="#b07a2a" stroke-width="2.5" stroke-linecap="round"/>
           <use href="#star" transform="translate(132 -8) scale(.85)" fill="#ffd27a"/>
           <circle cx="139" cy="-2" r="1" fill="#ffd27a"/><circle cx="127" cy="-14" r="1" fill="#ffd27a"/><circle cx="137" cy="-15" r=".8" fill="#fff3c4"/>
         </g>
-        <g class="orb o5"><path d="M143 7 155-5M153-7l4 4M145 1l4 4" stroke="#cfd6e4" stroke-width="2" stroke-linecap="round"/></g>
+        <!-- sword -->
+        <g class="orb o5"><g transform="rotate(-40 150 0)">
+          <polygon points="144.5,-2 161,-2 166,0 161,2 144.5,2" fill="#cfd6e4"/>
+          <path d="M146 0H159" stroke="#8b93a7" stroke-width=".8"/>
+          <rect x="142" y="-5.5" width="2.5" height="11" rx="1" fill="#f4b860"/>
+          <rect x="136" y="-1.3" width="6" height="2.6" fill="#8b5a2b"/>
+          <circle cx="135" r="2.2" fill="#f4b860"/>
+        </g></g>
       </svg>
 
       <!-- A good story: an open book with a star, the moon, a quill and a speech bubble -->
@@ -127,15 +134,15 @@
         <g class="orbits"><circle r="62"/><circle r="86"/><circle r="110"/><circle r="132"/><circle r="150"/></g>
         <g class="orb o1"><use href="#star2" x="62" fill="#ffd27a"/></g>
         <!-- a nice cup of coffee or tea -->
-        <g class="orb o2">
+        <g class="orb o2"><g class="upright">
           <path d="M83-11q-2-3 0-6M87-11q-2-3 0-6" fill="none" stroke="#cfd6e4" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
           <path d="M92-3a3.5 3.5 0 0 1 0 7" fill="none" stroke="#e8e0d0" stroke-width="2"/>
           <rect x="79" y="-6" width="13" height="13" rx="2.5" fill="#e8e0d0"/>
           <rect x="80" y="-5" width="11" height="2.5" rx="1" fill="#8b5a2b"/>
-        </g>
-        <g class="orb o3"><path d="M113-8A8 8 0 1 0 113 8 10 10 0 0 1 113-8Z" fill="#e8d3b5"/></g>
+        </g></g>
+        <g class="orb o3"><g class="upright"><path d="M113-8A8 8 0 1 0 113 8 10 10 0 0 1 113-8Z" fill="#e8d3b5"/></g></g>
         <g class="orb o4"><path d="M125 8Q129-6 141-12 137 0 125 8Z" fill="#cfd6e4"/><path d="M125 8 121 12" stroke="#cfd6e4" stroke-width="1.5"/></g>
-        <g class="orb o5"><rect x="139" y="-9" width="24" height="15" rx="4" fill="#6fa8dc"/><path d="M144 6 142 11 149 6Z" fill="#6fa8dc"/><path d="M144-3H158M144 1H153" stroke="#dbe9f6" stroke-width="1.3"/></g>
+        <g class="orb o5"><g class="upright"><rect x="139" y="-9" width="24" height="15" rx="4" fill="#6fa8dc"/><path d="M144 6 142 11 149 6Z" fill="#6fa8dc"/><path d="M144-3H158M144 1H153" stroke="#dbe9f6" stroke-width="1.3"/></g></g>
       </svg>
 
       <!-- Tinkering: a little board with a gear, an LED, wifi and a spark in orbit -->
@@ -148,9 +155,21 @@
         <rect x="20" y="0" width="12" height="16" rx="1" fill="#b9c0cc"/>
         <g class="orbits"><circle r="65"/><circle r="95"/><circle r="125"/><circle r="150"/></g>
         <g class="orb o2"><circle cx="65" r="6" fill="none" stroke="#b9a99a" stroke-width="5" stroke-dasharray="3 2.2"/><circle cx="65" r="3" fill="#b9a99a"/></g>
-        <g class="orb o3"><circle cx="95" r="9" fill="#e05a6a" opacity=".3"/><circle cx="95" r="4" fill="#e05a6a"/></g>
-        <g class="orb o4"><path d="M117-2A11 11 0 0 1 133-2M120 2A6 6 0 0 1 130 2" fill="none" stroke="#6fa8dc" stroke-width="2" stroke-linecap="round"/><circle cx="125" cy="6" r="1.8" fill="#6fa8dc"/></g>
-        <g class="orb o5"><polygon points="152,-10 144,2 150,2 147,11 156,-2 150,-2" fill="#ffd27a"/></g>
+        <!-- LED, side view: dome, rim and two legs (the longer one is the anode) -->
+        <g class="orb o3"><g class="upright">
+          <circle cx="95" cy="-5" r="10" fill="#e05a6a" opacity=".2"/>
+          <path d="M92 8V13M98 8V16" stroke="#b9c0cc" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M90 6V-5A5 5 0 0 1 100-5V6Z" fill="#e05a6a"/>
+          <rect x="89" y="5" width="12" height="2.5" rx=".8" fill="#c0485a"/>
+          <path d="M92-6A3 3 0 0 1 94-9" stroke="#ffd0d6" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        </g></g>
+        <g class="orb o4"><g class="upright"><path d="M117-2A11 11 0 0 1 133-2M120 2A6 6 0 0 1 130 2" fill="none" stroke="#6fa8dc" stroke-width="2" stroke-linecap="round"/><circle cx="125" cy="6" r="1.8" fill="#6fa8dc"/></g></g>
+        <!-- terminal -->
+        <g class="orb o5"><g class="upright">
+          <rect x="138" y="-10" width="25" height="19" rx="3" fill="#1b1f2a" stroke="#9fd3a8" stroke-width="1.2"/>
+          <path d="M138-5H163" stroke="#9fd3a8" stroke-width=".8"/>
+          <path d="M142-1 146 2 142 5M148 5H154" fill="none" stroke="#9fd3a8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g></g>
       </svg>
 
       <figcaption>Orbiting today: <b>Space</b></figcaption>
@@ -169,28 +188,38 @@
         </article>
         <article data-scene="1">
           <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.3" class="dot"/><circle cx="16" cy="16" r="1.3" class="dot"/><circle cx="12" cy="12" r="1.3" class="dot"/></svg>
-          <h3>Board games with lore</h3>
-          <p>Games where the theme tells a story, like Spirit Island or Betrayal at the House on the Hill.</p>
+          <h3>Board games with a theme</h3>
+          <p>Games where the theme tells a story instead of just decorating the scoring. Co-op is my
+            favourite: winning or losing together against the game. What gives them depth for me is a
+            world with its own history, a board that changes as you play, and the moment a plan falls
+            apart and everyone has to improvise.</p>
         </article>
         <article data-scene="2">
           <svg viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M12 6 17 15H7z"/></svg>
           <h3>Tabletop RPGs</h3>
-          <p>D&amp;D and Daggerheart, around a table with friends.</p>
+          <p>D&amp;D and Daggerheart, around a table with friends. It's collaborative storytelling with a
+            healthy dose of improv: nobody knows where the story goes until the dice and the players
+            take it there.</p>
         </article>
         <article data-scene="3">
           <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11" r="1" class="dot"/><circle cx="18" cy="14" r="1" class="dot"/></svg>
           <h3>Story-driven games</h3>
-          <p>If it has a good narrative, I'm in.</p>
+          <p>If it has a good narrative, I'm in. From saving existence itself, to automating sprawling
+            factories, to cozy pixel-art games about a quiet life: as long as there's a story pulling
+            me forward.</p>
         </article>
         <article data-scene="4">
           <svg viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"/></svg>
           <h3>A good story, anywhere</h3>
-          <p>Books, shows, a campaign that goes off the rails.</p>
+          <p>Books, series, films, a campaign that goes off the rails. A good story pulls me in wherever I
+            find it, and it's the common thread through almost everything on this page.</p>
         </article>
         <article data-scene="5">
           <svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
           <h3>Tinkering</h3>
-          <p>Raspberry Pis and home automation.</p>
+          <p>Raspberry Pis, home automation and small tools that make daily life a bit easier. Most of my
+            side projects start with "could I build this myself?", like a little e-ink display that
+            shows our energy use at home.</p>
         </article>
       </div>
     </section>

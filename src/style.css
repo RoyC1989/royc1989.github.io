@@ -64,7 +64,9 @@ h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; line-height: 1.1; }
   transition: opacity .9s ease, transform 1.2s cubic-bezier(.2, .8, .2, 1);
 }
 .scene.active { opacity: 1; transform: none; }
-.scene:not(.active) .orb { animation-play-state: paused; }
+/* .upright turns back as fast as its orbit turns, so the icon keeps facing up. */
+.upright { animation: inherit; animation-direction: reverse; transform-box: fill-box; transform-origin: center; }
+.scene:not(.active) :is(.orb, .upright) { animation-play-state: paused; }
 .scenes figcaption { grid-area: 2 / 1; }
 .interests article { cursor: default; }
 @media (prefers-reduced-motion: reduce) { .scene { transition: opacity .4s; transform: none; } }
