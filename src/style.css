@@ -56,6 +56,10 @@ a { color: var(--accent); }
 .scrolled :is(.hello .me, .hello h1, .tagline) { view-transition-name: none; visibility: hidden; } /* they live in the bar now */
 .scrolled .bar { view-transition-name: bar; }
 .vt .bar { transition: none; } /* the view transition animates it instead */
+/* Only the named pieces animate: no snapshot of the whole page, which ghosts while scrolling,
+   and the transition layer lets scrolling and clicks through. */
+:root { view-transition-name: none; }
+::view-transition { pointer-events: none; }
 /* The moving pieces fly in front of the frosted bar, not behind it. */
 ::view-transition-group(bar) { z-index: 1; }
 ::view-transition-group(avatar), ::view-transition-group(hello), ::view-transition-group(tagline) { z-index: 2; }

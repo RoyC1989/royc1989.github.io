@@ -351,7 +351,8 @@
       const apply = () => { document.body.classList.toggle('scrolled', on); bar.inert = !on; };
       if (vt && !calm) document.startViewTransition(apply); else apply();
     }
-    const check = () => scrolled(scrollY > 8);
+    // A dead zone between 4px and 24px stops small scroll jitter from flipping the bar back and forth.
+    const check = () => { if (scrollY > 24) scrolled(true); else if (scrollY < 4) scrolled(false); };
     addEventListener('scroll', check, { passive: true });
     check();
     const looks = [...document.querySelectorAll('[data-me]')];
