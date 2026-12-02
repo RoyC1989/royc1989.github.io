@@ -3,14 +3,98 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Roy</title>
+  <title>Roy's backyard: projects, stories and tinkering</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Ccircle r='16' fill='%230b0e17'/%3E%3Ccircle r='10' fill='none' stroke='%23ffffff55' stroke-width='1.5'/%3E%3Ccircle r='5' fill='%23f4b860'/%3E%3Ccircle cx='7' cy='-7' r='3' fill='%236fa8dc'/%3E%3C/svg%3E">
   <meta name="description" content="Developer, tinkerer, and lifelong fan of a good story.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="hero wrap">
     <div class="intro">
-      <h1>Hi, I'm Roy.</h1>
+      <div class="hello">
+        <!-- A drawn me; the scene around me follows the centre of gravity (data-me = scene index). -->
+        <svg class="me" viewBox="20 20 160 160" role="img" aria-label="A drawing of Roy">
+          <defs>
+            <clipPath id="me-clip"><circle cx="100" cy="100" r="80"/></clipPath>
+            <radialGradient id="me-glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g clip-path="url(#me-clip)">
+            <!-- Backgrounds, one per interest (same order as the scenes) -->
+            <g data-me="0"><!-- Space: a window on the neighbourhood -->
+              <rect width="200" height="200" fill="#10172e"/>
+              <g fill="#fff"><circle cx="30" cy="50" r="1.2"/><circle cx="48" cy="28" r=".9"/><circle cx="22" cy="92" r="1"/><circle cx="150" cy="22" r="1"/><circle cx="186" cy="96" r="1.2"/><circle cx="142" cy="104" r=".8"/><circle cx="40" cy="120" r=".8"/><circle cx="176" cy="130" r=".9"/></g>
+              <g transform="translate(-10 8)"><circle cx="166" cy="58" r="13" fill="#d9b48f"/>
+              <ellipse cx="166" cy="58" rx="27" ry="6" fill="none" stroke="#e8d3b5" stroke-width="2.5" transform="rotate(-18 166 58)"/></g>
+              <circle cx="44" cy="80" r="6" fill="#6fa8dc"/><circle cx="53" cy="75" r="1.8" fill="#ccc"/>
+            </g>
+            <g data-me="1"><!-- Board games: a game shelf and a hex map on the wall -->
+              <rect width="200" height="200" fill="#251f33"/>
+              <g transform="translate(-8 10)"><rect x="140" y="28" width="52" height="66" rx="3" fill="#1a3a3a" stroke="#f4b860" stroke-width="3"/>
+              <g fill="#3c7a5a" stroke="#1a3a3a" stroke-width="1.5"><path d="M156 46l7-4 7 4v8l-7 4-7-4z"/><path d="M170 54l7-4 7 4v8l-7 4-7-4z" fill="#c79b5a"/><path d="M156 62l7-4 7 4v8l-7 4-7-4z" fill="#5a8fc7"/></g></g>
+              <rect x="8" y="112" width="52" height="4" fill="#5a4636"/>
+              <rect x="14" y="84" width="40" height="10" fill="#c8443a"/><rect x="18" y="94" width="34" height="9" fill="#5a8fc7"/><rect x="12" y="103" width="44" height="9" fill="#f4b860"/>
+            </g>
+            <g data-me="2"><!-- Tabletop RPGs: a treasure map and candlelight -->
+              <rect width="200" height="200" fill="#2a211c"/>
+              <circle cx="38" cy="80" r="30" fill="url(#me-glow)"/>
+              <rect x="28" y="80" width="12" height="30" rx="2" fill="#efe3c8"/><path d="M34 62q6 9 0 16q-6-7 0-16z" fill="#ffd27a"/>
+              <g transform="translate(-10 12)"><path d="M142 30h46l-3 62h-46z" fill="#d8c49a" stroke="#8a6a44" stroke-width="2"/>
+              <path d="M148 80q10-20 20-14t12-24" fill="none" stroke="#8a4a34" stroke-width="2" stroke-dasharray="3 3"/>
+              <path d="M176 38l6 6m0-6l-6 6" stroke="#c8443a" stroke-width="2.5"/></g>
+            </g>
+            <g data-me="3"><!-- Story-driven games: a dragon painting -->
+              <rect width="200" height="200" fill="#221a2c"/>
+              <g transform="translate(-10 10)"><rect x="138" y="24" width="56" height="72" rx="2" fill="#3a2430" stroke="#f4b860" stroke-width="3"/>
+              <g fill="#c8443a"><path d="M160 66l8-28 6 18 10-16-4 26z"/><ellipse cx="168" cy="70" rx="14" ry="6"/><path d="M178 68q8-6 8-14l7-1-4 6q3 6-6 13z"/><path d="M155 70q-9 6-5 14q2-6 8-10z"/></g>
+              <path d="M193 52q6-2 10 2" stroke="#f4b860" stroke-width="2" fill="none"/></g>
+            </g>
+            <g data-me="4"><!-- A good story: a bookshelf -->
+              <rect width="200" height="200" fill="#1c2626"/>
+              <g transform="translate(-6 16)"><rect x="140" y="40" width="60" height="4" fill="#5a4636"/><rect x="140" y="86" width="60" height="4" fill="#5a4636"/>
+                <rect x="146" y="16" width="8" height="24" fill="#c8443a"/><rect x="155" y="20" width="6" height="20" fill="#f4b860"/><rect x="162" y="14" width="9" height="26" fill="#5a8fc7"/><rect x="172" y="22" width="7" height="18" fill="#9b7fd4"/>
+                <rect x="146" y="60" width="7" height="26" fill="#3c7a5a"/><rect x="154" y="64" width="9" height="22" fill="#d9b48f"/><rect x="164" y="58" width="6" height="28" fill="#c8443a"/><path d="M172 86l8-24 6 2-8 24z" fill="#5a8fc7"/></g>
+              <g transform="translate(8 8)"><rect x="0" y="70" width="52" height="4" fill="#5a4636"/><rect x="22" y="46" width="8" height="24" fill="#9b7fd4"/><rect x="31" y="50" width="7" height="20" fill="#f4b860"/><rect x="39" y="44" width="9" height="26" fill="#3c7a5a"/></g>
+            </g>
+            <g data-me="5"><!-- Tinkering: a pegboard and a bare-bulb lamp -->
+              <rect width="200" height="200" fill="#1a2224"/>
+              <g transform="translate(-12 14)"><g fill="#ffffff14"><circle cx="146" cy="30" r="1.6"/><circle cx="160" cy="30" r="1.6"/><circle cx="174" cy="30" r="1.6"/><circle cx="146" cy="44" r="1.6"/><circle cx="174" cy="44" r="1.6"/><circle cx="188" cy="44" r="1.6"/><circle cx="146" cy="58" r="1.6"/><circle cx="160" cy="58" r="1.6"/><circle cx="188" cy="58" r="1.6"/><circle cx="160" cy="86" r="1.6"/><circle cx="174" cy="86" r="1.6"/></g>
+              <path d="M166 40l12 34" stroke="#b9c2cf" stroke-width="4" stroke-linecap="round"/><circle cx="165" cy="38" r="6" fill="none" stroke="#b9c2cf" stroke-width="3.5"/></g>
+              <g transform="translate(14 12)"><path d="M44 0v30l-14 14" fill="none" stroke="#11171c" stroke-width="3"/>
+              <circle cx="26" cy="52" r="26" fill="url(#me-glow)"/>
+              <circle cx="26" cy="52" r="8" fill="#ffe7a8"/><rect x="22" y="40" width="8" height="6" fill="#8a6a44"/></g>
+            </g>
+
+            <!-- Roy (the same in every scene) -->
+            <path d="M18 200q4-42 40-52l26-8h32l26 8q36 10 40 52z" fill="#1d2840"/>
+            <path d="M86 116v26q14 8 28 0v-26z" fill="#e3b394"/>
+            <path d="M84 138l16 18-8 6-14-18zM116 138l-16 18 8 6 14-18z" fill="#27334f" stroke="#0f1626"/>
+            <path d="M100 156v44" stroke="#0f1626" stroke-width="1.5"/>
+            <circle cx="103" cy="172" r="1.7" fill="#cfd6e4"/><circle cx="103" cy="190" r="1.7" fill="#cfd6e4"/><circle cx="86" cy="148" r="1.3" fill="#cfd6e4"/><circle cx="114" cy="148" r="1.3" fill="#cfd6e4"/>
+            <ellipse cx="66" cy="90" rx="6" ry="10" fill="#e9b898"/><ellipse cx="134" cy="90" rx="6" ry="10" fill="#e9b898"/>
+            <path d="M66 80q0-40 34-40t34 40v18q-2 32-34 36-32-4-34-36z" fill="#f3c9ab"/>
+            <path d="M66 90q2 42 34 46 32-4 34-46-4 20-14 22-10-8-20-8t-20 8q-10-2-14-22z" fill="#b5835b" opacity=".92"/>
+            <path d="M90 118q11 4 22-3" stroke="#6b3e2c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <path d="M64 86q-6-44 32-48 34-4 42 26 1 10-2 22-3-20-12-24-20-8-40-4-14 4-20 28z" fill="#9a6a45"/>
+            <g stroke="#7d5234" stroke-width="3" fill="none" stroke-linecap="round"><path d="M78 77q8-5 16-1"/><path d="M106 74q8-5 16 0"/></g>
+            <ellipse cx="86" cy="86" rx="5.5" ry="3" fill="#fff"/><ellipse cx="114" cy="85.5" rx="5.5" ry="3.3" fill="#fff"/>
+            <circle cx="86.5" cy="86" r="2.6" fill="#5b8fb9"/><circle cx="114.5" cy="85.5" r="2.6" fill="#5b8fb9"/>
+            <circle cx="86.5" cy="86" r="1.1" fill="#1b2433"/><circle cx="114.5" cy="85.5" r="1.1" fill="#1b2433"/>
+            <path d="M100 88q-3 11-1 14 3 1 5-1" stroke="#d29c7d" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <!-- the raised arm, holding whatever fits the scene -->
+            <path d="M26 200q8-28 26-36l18 6q-10 14-14 30z" fill="#222e48"/>
+
+            <!-- Props in hand -->
+            <g data-me="0"><path d="M62 124q9 12 7 34H55q-2-22 7-34z" fill="#e8ecf3"/><circle cx="62" cy="142" r="3.2" fill="#6fa8dc"/><path d="M55 150l-6 8h6zM69 150l6 8h-6z" fill="#d0704b"/></g>
+            <g data-me="1" fill="#f4b860"><path d="M61 120h2v4h4v2h-4v3h-2v-3h-4v-2h4z"/><path d="M56 131h12l-2 6h-8z"/><path d="M58 137h8l2 16h-12z"/><rect x="52" y="152" width="20" height="5" rx="1.5"/></g>
+            <g data-me="2"><path d="M62 126l13 7.5v15L62 156l-13-7.5v-15z" fill="#9b7fd4"/><path d="M62 132l8 13H54zM62 126v6m-13 1.5l5 11.5m21-11.5l-5 11.5M62 156l-8-11m8 11l8-11" stroke="#e5dcf7" stroke-width="1.2" fill="none"/></g>
+            <g data-me="3"><path d="M49 124h26q-1 22-13 24-12-2-13-24z" fill="#f4b860"/><ellipse cx="62" cy="125" rx="13" ry="3" fill="#8a1f2a"/><rect x="60" y="147" width="4" height="10" fill="#d9a04a"/><circle cx="62" cy="136" r="2.5" fill="#c8443a"/></g>
+            <g data-me="4"><path d="M50 134h22l-2 20H52z" fill="#e8ecf3"/><path d="M72 138q8 0 7 6t-8 6" fill="none" stroke="#e8ecf3" stroke-width="3"/><g stroke="#ffffff66" stroke-width="2" fill="none" stroke-linecap="round"><path d="M56 128q-3-5 0-9"/><path d="M64 128q-3-5 0-9"/></g></g>
+            <g data-me="5"><rect x="44" y="130" width="36" height="24" rx="2.5" fill="#2f8a4a" transform="rotate(-8 62 142)"/><g transform="rotate(-8 62 142)"><rect x="56" y="136" width="10" height="10" fill="#1b2433"/><rect x="70" y="140" width="7" height="9" fill="#b9c2cf"/><path d="M47 132.5h28" stroke="#f4b860" stroke-width="2" stroke-dasharray="1.5 1.5"/></g></g>
+            <ellipse cx="62" cy="161" rx="10" ry="8" fill="#f0c3a4"/><path d="M54 158h14M54 162h14" stroke="#d29c7d" stroke-width="1"/>
+          </g>
+        </svg>
+        <h1>Hi, I'm Roy.</h1>
+      </div>
       <p class="tagline">Developer, tinkerer, and lifelong fan of a good story.</p>
       <p>My road into software took a detour: at 26 I went back to school to study
         Electronics-ICT. An internship turned into my first developer job, and I've been
@@ -240,6 +324,7 @@
     const scenes = [...document.querySelectorAll('.scene')];
     const caption = document.querySelector('.scenes b');
     const cards = [...document.querySelectorAll('[data-scene]')];
+    const looks = [...document.querySelectorAll('[data-me]')];
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const fromHash = Number(location.hash.match(/^#scene-(\d+)$/)?.[1]);
     let current = Number.isInteger(fromHash) && scenes[fromHash] ? fromHash
@@ -251,6 +336,7 @@
       scenes.forEach((s, j) => s.classList.toggle('active', j === i));
       caption.textContent = scenes[i].dataset.title;
       cards.forEach((c) => c.classList.toggle('current', Number(c.dataset.scene) === i));
+      looks.forEach((l) => l.classList.toggle('on', Number(l.dataset.me) === i));
     }
     function play() {
       clearInterval(timer);

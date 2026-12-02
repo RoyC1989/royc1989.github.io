@@ -43,6 +43,11 @@ a { color: var(--accent); }
   padding-top: 4rem;
   padding-bottom: 2rem;
 }
+/* Drawn headshot next to the greeting; its surroundings swap with the hero scene. */
+.hello { display: flex; align-items: center; gap: 1.1rem; }
+.me { width: 5.5rem; height: 5.5rem; flex: none; border-radius: 50%; box-shadow: 0 0 0 2px #f4b86040, 0 0 24px -6px #f4b86066; }
+.me [data-me] { opacity: 0; transition: opacity .9s ease; }
+.me [data-me].on { opacity: 1; }
 h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; line-height: 1.1; }
 .tagline { color: var(--accent); font-size: 1.25rem; margin: .5rem 0 1.25rem; }
 .intro p:not(.tagline) { color: #c4cad8; max-width: 34rem; }
