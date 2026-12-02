@@ -46,16 +46,16 @@
         <use href="#hex" fill="#6aa36f" transform="translate(-15 -13)"/>
         <use href="#hex" fill="#d9b48f" transform="translate(15 -13)"/>
         <use href="#hex" fill="#8a9a5b" transform="translate(0 13)"/>
-        <g class="orbits"><circle r="70"/><circle r="102"/><circle r="138"/></g>
-        <g class="orb o2"><rect x="62" y="-8" width="16" height="16" rx="3" fill="#e8e0d0"/><circle cx="66" cy="-4" r="1.6" fill="#333"/><circle cx="70" r="1.6" fill="#333"/><circle cx="74" cy="4" r="1.6" fill="#333"/></g>
+        <g class="orbits"><g class="spin"><circle r="70"/><circle r="102"/><circle r="138"/></g></g>
+        <g class="orb o2"><g class="spin"><rect x="62" y="-8" width="16" height="16" rx="3" fill="#e8e0d0"/><circle cx="66" cy="-4" r="1.6" fill="#333"/><circle cx="70" r="1.6" fill="#333"/><circle cx="74" cy="4" r="1.6" fill="#333"/></g></g>
         <!-- chess king -->
-        <g class="orb o4" fill="#e8e0d0"><g class="upright">
+        <g class="orb o4" fill="#e8e0d0"><g class="spin">
           <rect x="101" y="-17" width="2" height="7"/><rect x="98.5" y="-14.5" width="7" height="2"/>
           <path d="M95-9H109L106-3H98Z"/><path d="M98-2H106L108 8H96Z"/>
           <rect x="93" y="8" width="18" height="3.5" rx="1.2"/>
         </g></g>
         <!-- a small hand of cards -->
-        <g class="orb o5" stroke="#0b0e17" stroke-width=".8"><g class="upright">
+        <g class="orb o5" stroke="#0b0e17" stroke-width=".8"><g class="spin">
           <rect x="132" y="-12" width="12" height="18" rx="2" fill="#6fa8dc" transform="rotate(-18 138 10)"/>
           <rect x="132" y="-12" width="12" height="18" rx="2" fill="#e05a6a"/>
           <rect x="132" y="-12" width="12" height="18" rx="2" fill="#e8e0d0" transform="rotate(18 138 10)"/>
@@ -73,11 +73,11 @@
           <path d="M0-18-29.4-17M0-18 0-34M0-18 29.4-17M15.6 9 29.4-17M15.6 9 29.4 17M15.6 9 0 34M-15.6 9-29.4 17M-15.6 9-29.4-17M-15.6 9 0 34"/>
         </g>
         <text y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#ffd27a">20</text>
-        <g class="orbits"><circle r="62"/><circle r="92"/><circle r="120"/><circle r="148"/></g>
-        <g class="orb o1"><polygon points="62,-8 69,5 55,5" fill="#6fa8dc"/></g>
-        <g class="orb o3"><rect x="85" y="-7" width="14" height="14" rx="2.5" fill="#e8e0d0"/><circle cx="92" r="1.8" fill="#333"/></g>
-        <g class="orb o4"><polygon points="120,-10 128,0 120,10 112,0" fill="#b48ee0"/><path d="M112 0H128" stroke="#7d5bb0"/></g>
-        <g class="orb o5"><polygon points="148,-9 156.6,-2.8 153.3,7.3 142.7,7.3 139.4,-2.8" fill="#6aa36f"/></g>
+        <g class="orbits"><g class="spin"><circle r="62"/><circle r="92"/><circle r="120"/><circle r="148"/></g></g>
+        <g class="orb o1"><g class="spin"><polygon points="62,-8 69,5 55,5" fill="#6fa8dc"/></g></g>
+        <g class="orb o3"><g class="spin"><rect x="85" y="-7" width="14" height="14" rx="2.5" fill="#e8e0d0"/><circle cx="92" r="1.8" fill="#333"/></g></g>
+        <g class="orb o4"><g class="spin"><polygon points="120,-10 128,0 120,10 112,0" fill="#b48ee0"/><path d="M112 0H128" stroke="#7d5bb0"/></g></g>
+        <g class="orb o5"><g class="spin"><polygon points="148,-9 156.6,-2.8 153.3,7.3 142.7,7.3 139.4,-2.8" fill="#6aa36f"/></g></g>
       </svg>
 
       <!-- Story-driven games: a gamepad with a heart, a star and a coin in orbit -->
@@ -95,28 +95,28 @@
         <polygon points="-31,13 -20,4 -8,13" fill="#5a4290"/>
         <rect x="-4" y="18" width="8" height="8" fill="#2a3045"/>
         <rect x="-16" y="26" width="32" height="3.5" rx="1.7" fill="#3a4260"/>
-        <g class="orbits"><circle r="62"/><circle r="95"/><circle r="125"/><circle r="150"/></g>
-        <g class="orb o2"><g class="upright"><path d="M62 6C52-2 54-10 59-10 61-10 62-8 62-7 62-8 63-10 65-10 70-10 72-2 62 6Z" fill="#e05a6a"/></g></g>
+        <g class="orbits"><g class="spin"><circle r="62"/><circle r="95"/><circle r="125"/><circle r="150"/></g></g>
+        <g class="orb o2"><g class="spin"><path d="M62 6C52-2 54-10 59-10 61-10 62-8 62-7 62-8 63-10 65-10 70-10 72-2 62 6Z" fill="#e05a6a"/></g></g>
         <!-- controller -->
-        <g class="orb o3"><g class="upright">
+        <g class="orb o3"><g class="spin">
           <rect x="82" y="-8" width="26" height="15" rx="7.5" fill="#2a3045" stroke="#f4b860" stroke-width="1.5"/>
           <path d="M86.5-.5h6M89.5-3.5v6" stroke="#f4b860" stroke-width="1.6" stroke-linecap="round"/>
           <circle cx="100" cy="-2" r="1.6" fill="#e05a6a"/><circle cx="103.5" cy="1.5" r="1.6" fill="#6fa8dc"/>
         </g></g>
         <!-- wand -->
-        <g class="orb o4">
+        <g class="orb o4"><g class="spin">
           <path d="M117 10 130-5" stroke="#b07a2a" stroke-width="2.5" stroke-linecap="round"/>
           <use href="#star" transform="translate(132 -8) scale(.85)" fill="#ffd27a"/>
           <circle cx="139" cy="-2" r="1" fill="#ffd27a"/><circle cx="127" cy="-14" r="1" fill="#ffd27a"/><circle cx="137" cy="-15" r=".8" fill="#fff3c4"/>
-        </g>
+        </g></g>
         <!-- sword -->
-        <g class="orb o5"><g transform="rotate(-40 150 0)">
+        <g class="orb o5"><g class="spin"><g transform="rotate(-40 150 0)">
           <polygon points="144.5,-2 161,-2 166,0 161,2 144.5,2" fill="#cfd6e4"/>
           <path d="M146 0H159" stroke="#8b93a7" stroke-width=".8"/>
           <rect x="142" y="-5.5" width="2.5" height="11" rx="1" fill="#f4b860"/>
           <rect x="136" y="-1.3" width="6" height="2.6" fill="#8b5a2b"/>
           <circle cx="135" r="2.2" fill="#f4b860"/>
-        </g></g>
+        </g></g></g>
       </svg>
 
       <!-- A good story: an open book with a star, the moon, a quill and a speech bubble -->
@@ -131,18 +131,18 @@
           <path d="M0-14C12-22 30-22 40-18V22C30 18 12 18 0 26Z"/>
         </g>
         <path d="M-32-8H-8M-32 0H-8M-32 8H-14M8-8H32M8 0H32M8 8H26" stroke="#9aa3b5" stroke-width="1.5"/>
-        <g class="orbits"><circle r="62"/><circle r="86"/><circle r="110"/><circle r="132"/><circle r="150"/></g>
-        <g class="orb o1"><use href="#star2" x="62" fill="#ffd27a"/></g>
+        <g class="orbits"><g class="spin"><circle r="62"/><circle r="86"/><circle r="110"/><circle r="132"/><circle r="150"/></g></g>
+        <g class="orb o1"><g class="spin"><use href="#star2" x="62" fill="#ffd27a"/></g></g>
         <!-- a nice cup of coffee or tea -->
-        <g class="orb o2"><g class="upright">
+        <g class="orb o2"><g class="spin">
           <path d="M83-11q-2-3 0-6M87-11q-2-3 0-6" fill="none" stroke="#cfd6e4" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
           <path d="M92-3a3.5 3.5 0 0 1 0 7" fill="none" stroke="#e8e0d0" stroke-width="2"/>
           <rect x="79" y="-6" width="13" height="13" rx="2.5" fill="#e8e0d0"/>
           <rect x="80" y="-5" width="11" height="2.5" rx="1" fill="#8b5a2b"/>
         </g></g>
-        <g class="orb o3"><g class="upright"><path d="M113-8A8 8 0 1 0 113 8 10 10 0 0 1 113-8Z" fill="#e8d3b5"/></g></g>
-        <g class="orb o4"><path d="M125 8Q129-6 141-12 137 0 125 8Z" fill="#cfd6e4"/><path d="M125 8 121 12" stroke="#cfd6e4" stroke-width="1.5"/></g>
-        <g class="orb o5"><g class="upright"><rect x="139" y="-9" width="24" height="15" rx="4" fill="#6fa8dc"/><path d="M144 6 142 11 149 6Z" fill="#6fa8dc"/><path d="M144-3H158M144 1H153" stroke="#dbe9f6" stroke-width="1.3"/></g></g>
+        <g class="orb o3"><g class="spin"><path d="M113-8A8 8 0 1 0 113 8 10 10 0 0 1 113-8Z" fill="#e8d3b5"/></g></g>
+        <g class="orb o4"><g class="spin"><path d="M125 8Q129-6 141-12 137 0 125 8Z" fill="#cfd6e4"/><path d="M125 8 121 12" stroke="#cfd6e4" stroke-width="1.5"/></g></g>
+        <g class="orb o5"><g class="spin"><rect x="139" y="-9" width="24" height="15" rx="4" fill="#6fa8dc"/><path d="M144 6 142 11 149 6Z" fill="#6fa8dc"/><path d="M144-3H158M144 1H153" stroke="#dbe9f6" stroke-width="1.3"/></g></g>
       </svg>
 
       <!-- Tinkering: a little board with a gear, an LED, wifi and a spark in orbit -->
@@ -153,19 +153,19 @@
         <rect x="-10" y="-8" width="20" height="20" rx="2" fill="#1b1f2a"/>
         <g fill="#f4b860"><circle cx="-28" cy="-18" r="1.6"/><circle cx="-22" cy="-18" r="1.6"/><circle cx="-16" cy="-18" r="1.6"/><circle cx="-10" cy="-18" r="1.6"/><circle cx="-4" cy="-18" r="1.6"/><circle cx="2" cy="-18" r="1.6"/><circle cx="8" cy="-18" r="1.6"/><circle cx="14" cy="-18" r="1.6"/></g>
         <rect x="20" y="0" width="12" height="16" rx="1" fill="#b9c0cc"/>
-        <g class="orbits"><circle r="65"/><circle r="95"/><circle r="125"/><circle r="150"/></g>
-        <g class="orb o2"><circle cx="65" r="6" fill="none" stroke="#b9a99a" stroke-width="5" stroke-dasharray="3 2.2"/><circle cx="65" r="3" fill="#b9a99a"/></g>
+        <g class="orbits"><g class="spin"><circle r="65"/><circle r="95"/><circle r="125"/><circle r="150"/></g></g>
+        <g class="orb o2"><g class="spin"><circle cx="65" r="6" fill="none" stroke="#b9a99a" stroke-width="5" stroke-dasharray="3 2.2"/><circle cx="65" r="3" fill="#b9a99a"/></g></g>
         <!-- LED, side view: dome, rim and two legs (the longer one is the anode) -->
-        <g class="orb o3"><g class="upright">
+        <g class="orb o3"><g class="spin">
           <circle cx="95" cy="-5" r="10" fill="#e05a6a" opacity=".2"/>
           <path d="M92 8V13M98 8V16" stroke="#b9c0cc" stroke-width="1.4" stroke-linecap="round"/>
           <path d="M90 6V-5A5 5 0 0 1 100-5V6Z" fill="#e05a6a"/>
           <rect x="89" y="5" width="12" height="2.5" rx=".8" fill="#c0485a"/>
           <path d="M92-6A3 3 0 0 1 94-9" stroke="#ffd0d6" stroke-width="1.2" fill="none" stroke-linecap="round"/>
         </g></g>
-        <g class="orb o4"><g class="upright"><path d="M117-2A11 11 0 0 1 133-2M120 2A6 6 0 0 1 130 2" fill="none" stroke="#6fa8dc" stroke-width="2" stroke-linecap="round"/><circle cx="125" cy="6" r="1.8" fill="#6fa8dc"/></g></g>
+        <g class="orb o4"><g class="spin"><path d="M117-2A11 11 0 0 1 133-2M120 2A6 6 0 0 1 130 2" fill="none" stroke="#6fa8dc" stroke-width="2" stroke-linecap="round"/><circle cx="125" cy="6" r="1.8" fill="#6fa8dc"/></g></g>
         <!-- terminal -->
-        <g class="orb o5"><g class="upright">
+        <g class="orb o5"><g class="spin">
           <rect x="138" y="-10" width="25" height="19" rx="3" fill="#1b1f2a" stroke="#9fd3a8" stroke-width="1.2"/>
           <path d="M138-5H163" stroke="#9fd3a8" stroke-width=".8"/>
           <path d="M142-1 146 2 142 5M148 5H154" fill="none" stroke="#9fd3a8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>

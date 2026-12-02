@@ -64,9 +64,14 @@ h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; line-height: 1.1; }
   transition: opacity .9s ease, transform 1.2s cubic-bezier(.2, .8, .2, 1);
 }
 .scene.active { opacity: 1; transform: none; }
-/* .upright turns back as fast as its orbit turns, so the icon keeps facing up. */
-.upright { animation: inherit; animation-direction: reverse; transform-box: fill-box; transform-origin: center; }
-.scene:not(.active) :is(.orb, .upright) { animation-play-state: paused; }
+/* Each orbiting icon also turns on its own axis, at its own speed, like a planet. */
+.spin { animation: orbit 20s linear infinite; transform-box: fill-box; transform-origin: center; }
+.o1 .spin { animation-duration: 6s; }
+.o2 .spin { animation-duration: 11s; animation-direction: reverse; }
+.o3 .spin { animation-duration: 17s; }
+.o4 .spin { animation-duration: 9s; animation-direction: reverse; }
+.o5 .spin { animation-duration: 25s; }
+.scene:not(.active) :is(.orb, .spin) { animation-play-state: paused; }
 .scenes figcaption { grid-area: 2 / 1; }
 .interests article { cursor: default; }
 @media (prefers-reduced-motion: reduce) { .scene { transition: opacity .4s; transform: none; } }
@@ -80,7 +85,7 @@ h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; line-height: 1.1; }
 .o4 { animation-duration: 36s; animation-delay: -20s; }
 .o5 { animation-duration: 70s; animation-delay: -12s; }
 @keyframes orbit { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .orb { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .orb, .spin { animation: none; } }
 
 /* Sections */
 section { margin: 3rem 0; }
