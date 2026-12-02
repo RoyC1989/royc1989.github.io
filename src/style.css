@@ -43,12 +43,26 @@ a { color: var(--accent); }
   padding-top: 4rem;
   padding-bottom: 2rem;
 }
-/* Frosted bar that slides in once the greeting is out of view, so the avatar stays in sight. */
+/* Frosted bar that appears once the greeting reaches the top, so the avatar stays in sight. */
 .bar { position: fixed; inset: 0 0 auto; z-index: 10; display: flex; align-items: center; gap: .75rem;
   padding: .45rem max(1.5rem, calc((100% - 65rem) / 2)); color: var(--text); text-decoration: none;
   background: #0b0e17a6; backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
   border-bottom: 1px solid var(--line); transform: translateY(-110%); transition: transform .45s cubic-bezier(.2, .8, .2, 1); }
-.bar.shown { transform: none; }
+.scrolled .bar { transform: none; }
+/* Morph: each pair shares a name, held by the hero before scrolling and by the bar after. */
+.hello .me, .scrolled .bar .me { view-transition-name: avatar; }
+.hello h1, .scrolled .bar-text b { view-transition-name: hello; }
+.tagline, .scrolled .role { view-transition-name: tagline; }
+.scrolled :is(.hello .me, .hello h1, .tagline) { view-transition-name: none; }
+.scrolled .bar { view-transition-name: bar; }
+.vt .bar { transition: none; } /* the view transition animates it instead */
+::view-transition-group(*) { animation-duration: .5s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+/* Text scales by its height so it shrinks into place instead of stretching. */
+::view-transition-old(hello), ::view-transition-new(hello),
+::view-transition-old(tagline), ::view-transition-new(tagline) { height: 100%; width: auto; }
+::view-transition-new(bar):only-child { animation: bar-in .5s cubic-bezier(.2, .8, .2, 1); }
+::view-transition-old(bar):only-child { animation: bar-in .4s ease reverse; }
+@keyframes bar-in { from { transform: translateY(-100%); opacity: 0; } }
 .bar-me { display: flex; }
 .bar .me { width: 2.75rem; height: 2.75rem; box-shadow: 0 0 0 1.5px #f4b86040; }
 .bar-text { display: grid; line-height: 1.25; }

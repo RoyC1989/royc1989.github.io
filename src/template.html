@@ -334,6 +334,7 @@
     // Interest "systems": cycle every few seconds, hover an interest to show its own,
     // click the illustration to skip ahead. #scene-N picks a start scene.
     const scenes = [...document.querySelectorAll('.scene')];
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const caption = document.querySelector('.scenes b');
     const cards = [...document.querySelectorAll('[data-scene]')];
     // The sticky bar gets its own copy of the avatar (with its own ids) and a role per scene.
@@ -341,12 +342,18 @@
     const role = bar.querySelector('.role');
     bar.querySelector('.bar-me').innerHTML = document.querySelector('.me').outerHTML
       .replace(/me-([\w-]+)/g, 'bar-$1').replace('role="img"', 'aria-hidden="true"');
-    new IntersectionObserver(([hello]) => {
-      bar.classList.toggle('shown', !hello.isIntersecting);
-      bar.inert = hello.isIntersecting;
-    }).observe(document.querySelector('.hello'));
+    // When the greeting reaches the top, the avatar, name and tagline morph into the bar
+    // (a view transition where supported, a plain slide elsewhere) and back when scrolling up.
+    const vt = 'startViewTransition' in document;
+    document.documentElement.classList.toggle('vt', vt);
+    function scrolled(on) {
+      if (document.body.classList.contains('scrolled') === on) return;
+      const apply = () => { document.body.classList.toggle('scrolled', on); bar.inert = !on; };
+      if (vt && !calm) document.startViewTransition(apply); else apply();
+    }
+    new IntersectionObserver(([hello]) => scrolled(!hello.isIntersecting), { rootMargin: '-64px 0px 0px 0px' })
+      .observe(document.querySelector('.hello'));
     const looks = [...document.querySelectorAll('[data-me]')];
-    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const fromHash = Number(location.hash.match(/^#scene-(\d+)$/)?.[1]);
     let current = Number.isInteger(fromHash) && scenes[fromHash] ? fromHash
       : Math.floor(Math.random() * scenes.length);
