@@ -43,7 +43,7 @@ a { color: var(--accent); }
   padding-top: 4rem;
   padding-bottom: 2rem;
 }
-/* Drawn headshot next to the greeting; its surroundings swap with the hero scene. */
+/* My old silhouette next to the greeting; the room around it swaps with the hero scene. */
 .hello { display: flex; align-items: center; gap: 1.1rem; }
 .me { width: 6.5rem; height: 6.5rem; flex: none; border-radius: 50%; box-shadow: 0 0 0 2px #f4b86040, 0 0 24px -6px #f4b86066; }
 /* On a swap the room drifts into focus and the new object is raised into his hand. */
@@ -54,12 +54,14 @@ a { color: var(--accent); }
 .me [data-me].on { opacity: 1; transform: none; }
 /* Small signs of life: candle flicker, rising steam, glowing lamps, twinkling stars. */
 .me .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 1.6s ease-in-out infinite alternate; }
+.me .bob { transform-box: fill-box; transform-origin: center; animation: bob 4s ease-in-out infinite alternate; }
 .me .steam path { animation: steam 3s ease-in-out infinite; }
 .me .steam path + path { animation-delay: -1.5s; }
 .me .pulse { animation: pulse 3.5s ease-in-out infinite alternate; }
 .me .twinkle circle:nth-child(odd) { animation: pulse 2.4s ease-in-out infinite alternate; }
 @keyframes flicker { 50% { transform: scale(.9, 1.08) skewX(3deg); } to { transform: scale(1.05, .94) skewX(-2deg); } }
 @keyframes steam { from { opacity: 0; transform: translateY(4px); } 40% { opacity: 1; } to { opacity: 0; transform: translateY(-6px); } }
+@keyframes bob { from { transform: translateY(2px) rotate(-3deg); } to { transform: translateY(-3px) rotate(3deg); } }
 @keyframes pulse { to { opacity: .45; } }
 @media (prefers-reduced-motion: reduce) { .me *, .me [data-me] { animation: none; transition: none; } }
 h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0; line-height: 1.1; }
